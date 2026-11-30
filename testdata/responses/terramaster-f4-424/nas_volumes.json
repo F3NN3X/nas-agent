@@ -1,0 +1,39 @@
+[
+ {
+  "mount_point": "/",
+  "device": "md9",
+  "source": "/dev/md9",
+  "filesystem": "ext4",
+  "role": "system",
+  "arrays": [
+   "md9"
+  ],
+  "disks": [
+   "sdza"
+  ],
+  "read_only": false,
+  "statfs_error": "the host's root filesystem is only readable from a privileged container"
+ },
+ {
+  "mount_point": "/Volume1",
+  "device": "dm-0",
+  "source": "/dev/mapper/vg0-lv0",
+  "filesystem": "btrfs",
+  "role": "data",
+  "arrays": [
+   "md0"
+  ],
+  "disks": [
+   "sda",
+   "sdb",
+   "sdc",
+   "sdd"
+  ],
+  "lvm_volume_group": "vg0",
+  "read_only": false,
+  "total_bytes": 59967969165312,
+  "used_bytes": 19052721762304,
+  "free_bytes": 40913730637824,
+  "used_percent": 31.77
+ }
+]

@@ -1,0 +1,133 @@
+{
+ "auth_required": true,
+ "collected_at": "2026-11-30T23:10:55.994064543Z",
+ "name": "nas-agent",
+ "platform": "terramaster",
+ "read_only": true,
+ "routes": [
+  {
+   "path": "/api/v1/health",
+   "description": "Liveness; never needs the token"
+  },
+  {
+   "path": "/api/v1/system",
+   "description": "Host, OS version, model, uptime, CPU, memory, temperatures and fans (Unraid shape)"
+  },
+  {
+   "path": "/api/v1/array",
+   "description": "Data storage as one array: state, capacity, parity or redundancy, sync progress, pools (Unraid shape)"
+  },
+  {
+   "path": "/api/v1/disks",
+   "description": "Every disk: role, md status, SMART, temperature, spin state, I/O counters and rates (Unraid shape)"
+  },
+  {
+   "path": "/api/v1/disks/{id}",
+   "description": "One disk, by device (sata1, sda), name (disk1, cache) or id (model_serial)"
+  },
+  {
+   "path": "/api/v1/network",
+   "description": "Every interface: address, link, counters and rates (Unraid shape)"
+  },
+  {
+   "path": "/api/v1/docker",
+   "description": "Every container with CPU, memory, network and ports (Unraid shape)"
+  },
+  {
+   "path": "/api/v1/docker/{id}",
+   "description": "One container, by id or name"
+  },
+  {
+   "path": "/api/v1/nas",
+   "description": "This list, the agent's version and each data source's status"
+  },
+  {
+   "path": "/api/v1/nas/platform",
+   "description": "Which NAS this is and which files said so"
+  },
+  {
+   "path": "/api/v1/nas/raid",
+   "description": "Every md array: level, members, state, degraded, resync/rebuild progress, role and pool"
+  },
+  {
+   "path": "/api/v1/nas/pools",
+   "description": "Storage pools (SHR, TRAID, plain md): level, arrays, disks, state, capacity"
+  },
+  {
+   "path": "/api/v1/nas/volumes",
+   "description": "Mounted filesystems with size, used and free"
+  },
+  {
+   "path": "/api/v1/nas/smart",
+   "description": "smartctl's reading of each disk: health, attributes, temperature, NVMe health log"
+  },
+  {
+   "path": "/api/v1/nas/smart/{id}",
+   "description": "One disk's SMART reading"
+  },
+  {
+   "path": "/api/v1/nas/diskio",
+   "description": "Per-device I/O: bytes, operations, rates and utilisation (disks, md, dm)"
+  },
+  {
+   "path": "/api/v1/nas/cpu",
+   "description": "CPU model, per-core usage, load average and temperature"
+  },
+  {
+   "path": "/api/v1/nas/memory",
+   "description": "RAM and swap"
+  },
+  {
+   "path": "/api/v1/nas/network",
+   "description": "Physical interfaces only"
+  },
+  {
+   "path": "/api/v1/nas/sensors",
+   "description": "hwmon and thermal-zone temperatures, fans and voltages"
+  }
+ ],
+ "sources": {
+  "cpu": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:55.994064543Z"
+  },
+  "diskstats": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:55.994064543Z"
+  },
+  "docker": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:59.021093492Z"
+  },
+  "mdstat": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:55.994064543Z"
+  },
+  "memory": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:55.994064543Z"
+  },
+  "mounts": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:55.994064543Z"
+  },
+  "network": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:55.994064543Z"
+  },
+  "platform": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:09.783096548Z"
+  },
+  "sensors": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:55.994064543Z"
+  },
+  "smart": {
+   "ok": true,
+   "updated_at": "2026-11-30T23:10:11.536379455Z"
+  }
+ },
+ "uptime_seconds": 49,
+ "version": "0.1.1"
+}

@@ -161,12 +161,13 @@ func sensorType(chip, label string) string {
 	return "other"
 }
 
-// CPUTemp picks the processor's temperature: the package sensor (Intel), Tctl or Tdie (AMD), else the hottest CPU sensor.
+// CPUTemp picks the processor's temperature: the package sensor (Intel; "Physical id 0" on kernels before 4.x),
+// Tctl or Tdie (AMD), else the hottest CPU sensor.
 func CPUTemp(ts []Temperature) *float64 {
 	var best *float64
 	for _, t := range ts {
 		l := strings.ToLower(t.Label)
-		if t.SensorType == "cpu" && (strings.HasPrefix(l, "package id") || l == "tctl" || l == "tdie" || t.Name == "thermal_x86_pkg_temp") {
+		if t.SensorType == "cpu" && (strings.HasPrefix(l, "package id") || strings.HasPrefix(l, "physical id") || l == "tctl" || l == "tdie" || t.Name == "thermal_x86_pkg_temp") {
 			v := t.Value
 			return &v
 		}

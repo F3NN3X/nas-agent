@@ -1,0 +1,93 @@
+[
+ {
+  "name": "md0",
+  "state": "active",
+  "array_state": "clean",
+  "level": "raid5",
+  "members": [
+   {
+    "device": "sdd4",
+    "disk": "sdd",
+    "slot": 0,
+    "state": "in_sync"
+   },
+   {
+    "device": "sdb4",
+    "disk": "sdb",
+    "slot": 1,
+    "state": "in_sync"
+   },
+   {
+    "device": "sda4",
+    "disk": "sda",
+    "slot": 2,
+    "state": "in_sync"
+   },
+   {
+    "device": "sdc4",
+    "disk": "sdc",
+    "slot": 3,
+    "state": "in_sync"
+   }
+  ],
+  "raid_disks": 4,
+  "active_disks": 4,
+  "status_map": "UUUU",
+  "size_bytes": 59967972311040,
+  "degraded": false,
+  "mismatch_count": 0,
+  "chunk_kb": 512,
+  "role": "data",
+  "pool": "vg0",
+  "lvm_volume_group": "vg0",
+  "volumes": [
+   "/Volume1"
+  ]
+ },
+ {
+  "name": "md8",
+  "state": "active",
+  "array_state": "clean",
+  "level": "raid1",
+  "members": [
+   {
+    "device": "sdza3",
+    "disk": "sdza",
+    "slot": 0,
+    "state": "in_sync"
+   }
+  ],
+  "raid_disks": 1,
+  "active_disks": 1,
+  "status_map": "U",
+  "size_bytes": 2045771776,
+  "degraded": false,
+  "mismatch_count": 0,
+  "role": "swap",
+  "volumes": []
+ },
+ {
+  "name": "md9",
+  "state": "active",
+  "array_state": "clean",
+  "level": "raid1",
+  "members": [
+   {
+    "device": "sdza2",
+    "disk": "sdza",
+    "slot": 0,
+    "state": "in_sync"
+   }
+  ],
+  "raid_disks": 1,
+  "active_disks": 1,
+  "status_map": "U",
+  "size_bytes": 8187281408,
+  "degraded": false,
+  "mismatch_count": 0,
+  "role": "system",
+  "volumes": [
+   "/"
+  ]
+ }
+]

@@ -1,0 +1,76 @@
+{
+ "state": "STARTED",
+ "used_percent": 25,
+ "free_bytes": 8983075463168,
+ "total_bytes": 11976774008832,
+ "used_bytes": 2993698545664,
+ "parity_valid": true,
+ "num_disks": 6,
+ "num_data_disks": 5,
+ "num_parity_disks": 1,
+ "timestamp": "2026-11-30T23:10:59.346610044Z",
+ "capacity_sampled_at": "2026-11-30T23:10:59.346610044Z",
+ "level": "mixed",
+ "degraded": false,
+ "redundancy_valid": true,
+ "pools": [
+  {
+   "name": "vg1",
+   "level": "raid5",
+   "level_source": "md",
+   "layout": "md+lvm",
+   "arrays": [
+    "md2"
+   ],
+   "md_levels": [
+    "raid5"
+   ],
+   "disks": [
+    "sata1",
+    "sata2",
+    "sata3",
+    "sata4"
+   ],
+   "missing_disks": 0,
+   "state": "normal",
+   "degraded": false,
+   "parity_disks": 1,
+   "mismatch_count": 0,
+   "volumes": [
+    "/volume1"
+   ],
+   "total_bytes": 11507763576832,
+   "used_bytes": 2941256806400,
+   "free_bytes": 8566506770432,
+   "raw_size_bytes": 11987519864832
+  },
+  {
+   "name": "vg2",
+   "level": "raid1",
+   "level_source": "md",
+   "layout": "md+lvm",
+   "arrays": [
+    "md3"
+   ],
+   "md_levels": [
+    "raid1"
+   ],
+   "disks": [
+    "nvme0n1",
+    "nvme1n1"
+   ],
+   "missing_disks": 0,
+   "state": "normal",
+   "degraded": false,
+   "mismatch_count": 0,
+   "volumes": [
+    "/volume2"
+   ],
+   "total_bytes": 469010432000,
+   "used_bytes": 52441739264,
+   "free_bytes": 416568692736,
+   "raw_size_bytes": 489123414016
+  }
+ ],
+ "platform": "synology"
+}

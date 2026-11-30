@@ -1,0 +1,62 @@
+[
+ {
+  "mount_point": "/",
+  "device": "md0",
+  "source": "/dev/md0",
+  "filesystem": "ext4",
+  "role": "system",
+  "arrays": [
+   "md0"
+  ],
+  "disks": [
+   "sata1",
+   "sata2",
+   "sata3",
+   "sata4"
+  ],
+  "read_only": false,
+  "statfs_error": "the host's root filesystem is only readable from a privileged container"
+ },
+ {
+  "mount_point": "/volume1",
+  "device": "dm-5",
+  "source": "/dev/mapper/cachedev_1",
+  "filesystem": "btrfs",
+  "role": "data",
+  "arrays": [
+   "md2"
+  ],
+  "disks": [
+   "sata1",
+   "sata2",
+   "sata3",
+   "sata4"
+  ],
+  "lvm_volume_group": "vg1",
+  "read_only": false,
+  "total_bytes": 11507763576832,
+  "used_bytes": 2941256806400,
+  "free_bytes": 8566506770432,
+  "used_percent": 25.56
+ },
+ {
+  "mount_point": "/volume2",
+  "device": "dm-4",
+  "source": "/dev/mapper/cachedev_0",
+  "filesystem": "btrfs",
+  "role": "data",
+  "arrays": [
+   "md3"
+  ],
+  "disks": [
+   "nvme0n1",
+   "nvme1n1"
+  ],
+  "lvm_volume_group": "vg2",
+  "read_only": false,
+  "total_bytes": 469010432000,
+  "used_bytes": 52441739264,
+  "free_bytes": 416568692736,
+  "used_percent": 11.18
+ }
+]

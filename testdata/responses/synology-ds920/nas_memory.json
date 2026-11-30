@@ -1,0 +1,14 @@
+{
+ "total_bytes": 12385910784,
+ "used_bytes": 6865952768,
+ "free_bytes": 185905152,
+ "available_bytes": 5519958016,
+ "buffers_bytes": 37392384,
+ "cached_bytes": 10200506368,
+ "used_percent": 55.4,
+ "swap_total_bytes": 9579704320,
+ "swap_used_bytes": 5722112,
+ "swap_free_bytes": 9573982208,
+ "swap_used_percent": 0.1,
+ "timestamp": "2026-11-30T23:10:59.346610044Z"
+}

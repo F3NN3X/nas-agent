@@ -7,7 +7,8 @@ Usage: redact.py FILE [--names a,b,c] > OUT
   serial numbers  -> SERIAL-N, in JSON "serial_number" / "serial" fields and model_serial ids
   LVM UUIDs       -> LVM-REDACTED-N
   hostname        -> nas
-  --names         container or other names to replace with app-N
+  --names         other names to replace with app-N
+  A /api/v1/docker answer has its containers' names, images, mounts and networks replaced (nas-agent's own kept).
 """
 import json
 import re
@@ -20,6 +21,39 @@ if "--names" in args:
     names = [n for n in args[i + 1].split(",") if n]
     del args[i:i + 2]
 text = open(args[0], encoding="utf-8", errors="replace").read()
+
+
+def anonymise_containers(doc):
+    """A recorded /api/v1/docker answer: names, images, mounts and networks say what someone runs; replace them."""
+    items = doc if isinstance(doc, list) else [doc]
+    if not items or not all(isinstance(c, dict) and "image" in c and "state" in c for c in items):
+        return None
+    nets = {}
+    for i, c in enumerate(items, 1):
+        if c.get("name") == "nas-agent":
+            continue
+        app = "app-%d" % i
+        c["name"], c["image"], c["version"] = app, "example/%s:latest" % app, ""
+        c["id"] = "%012x" % (0xA0000000 + i)
+        for k, v in enumerate(c.get("volume_mappings") or [], 1):
+            v["container_path"] = "/data%d" % k
+            v["host_path"] = "/volume1/docker/%s/data%d" % (app, k)
+        for n in c.get("networks") or []:
+            if n.get("network") not in ("bridge", "host", "none"):
+                n["network"] = nets.setdefault(n["network"], "net-%d" % (len(nets) + 1))
+            n["network_id"] = ""
+        if c.get("network_mode") not in ("bridge", "host", "none", "default"):
+            c["network_mode"] = nets.setdefault(c["network_mode"], "net-%d" % (len(nets) + 1))
+    return doc
+
+
+try:
+    _doc = json.loads(text)
+    _anon = anonymise_containers(_doc)
+    if _anon is not None:
+        text = json.dumps(_anon, indent=1)
+except ValueError:
+    pass
 
 maps = {}
 

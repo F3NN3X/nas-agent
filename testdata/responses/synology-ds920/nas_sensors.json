@@ -1,0 +1,51 @@
+{
+ "temperatures": [
+  {
+   "name": "coretemp_Physical_id_0",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Physical id 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_0",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_1",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 1",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_2",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 2",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_3",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 3",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  }
+ ],
+ "fans": [],
+ "voltages": []
+}

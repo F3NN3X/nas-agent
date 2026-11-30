@@ -1,0 +1,718 @@
+[
+ {
+  "id": "0000a0000001",
+  "name": "app-1",
+  "image": "example/app-1:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks",
+  "network_mode": "net-1",
+  "ip_address": "172.31.0.2",
+  "networks": [
+   {
+    "network": "net-1",
+    "network_id": "",
+    "ip_address": "172.31.0.2",
+    "mac_address": "02:00:00:00:00:01"
+   }
+  ],
+  "cpu_percent": 0.15,
+  "memory_usage_bytes": 19181568,
+  "memory_usage_mb": 18.29,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.06,
+  "memory_display": "18.29 MiB / 31.10 GiB",
+  "network_rx_bytes": 44172416,
+  "network_tx_bytes": 6646,
+  "network_rx_bytes_per_sec": 25.2,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 311320576,
+  "block_write_bytes": 1718312960,
+  "ports": [
+   {
+    "private_port": 6881,
+    "public_port": 6881,
+    "type": "udp"
+   },
+   {
+    "private_port": 8112,
+    "public_port": 8112,
+    "type": "tcp"
+   },
+   {
+    "private_port": 6881,
+    "public_port": 6881,
+    "type": "tcp"
+   }
+  ],
+  "port_mappings": [
+   "6881:6881/udp",
+   "8112:8112/tcp",
+   "6881:6881/tcp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-1/data1",
+    "mode": "rw"
+   },
+   {
+    "container_path": "/data2",
+    "host_path": "/volume1/docker/app-1/data2",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "always",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-09-09T22:29:42Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a0000002",
+  "name": "app-2",
+  "image": "example/app-2:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks",
+  "network_mode": "net-2",
+  "ip_address": "172.31.0.3",
+  "networks": [
+   {
+    "network": "net-2",
+    "network_id": "",
+    "ip_address": "172.31.0.3",
+    "mac_address": "02:00:00:00:00:02"
+   }
+  ],
+  "cpu_percent": 1.24,
+  "memory_usage_bytes": 446763008,
+  "memory_usage_mb": 426.07,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 1.34,
+  "memory_display": "426.07 MiB / 31.10 GiB",
+  "network_rx_bytes": 45386819,
+  "network_tx_bytes": 135320,
+  "network_rx_bytes_per_sec": 31.5,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 1940672512,
+  "block_write_bytes": 36174577664,
+  "ports": [
+   {
+    "private_port": 9191,
+    "public_port": 9191,
+    "type": "tcp"
+   }
+  ],
+  "port_mappings": [
+   "9191:9191/tcp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-2/data1",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "always",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-09-09T22:34:36Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a0000003",
+  "name": "app-3",
+  "image": "example/app-3:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks (healthy)",
+  "health": "healthy",
+  "network_mode": "net-3",
+  "ip_address": "172.31.0.4",
+  "networks": [
+   {
+    "network": "net-3",
+    "network_id": "",
+    "ip_address": "172.31.0.4",
+    "mac_address": "02:00:00:00:00:03"
+   }
+  ],
+  "cpu_percent": 0.1,
+  "memory_usage_bytes": 97955840,
+  "memory_usage_mb": 93.42,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.29,
+  "memory_display": "93.42 MiB / 31.10 GiB",
+  "network_rx_bytes": 44205922,
+  "network_tx_bytes": 10160,
+  "network_rx_bytes_per_sec": 25.2,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 652132352,
+  "block_write_bytes": 297988096,
+  "ports": [
+   {
+    "private_port": 5001,
+    "public_port": 5001,
+    "type": "tcp"
+   }
+  ],
+  "port_mappings": [
+   "5001:5001/tcp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-3/data1",
+    "mode": "rw"
+   },
+   {
+    "container_path": "/data2",
+    "host_path": "/volume1/docker/app-3/data2",
+    "mode": "rw"
+   },
+   {
+    "container_path": "/data3",
+    "host_path": "/volume1/docker/app-3/data3",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "always",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-07-11T19:55:20Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a0000004",
+  "name": "app-4",
+  "image": "example/app-4:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks",
+  "network_mode": "net-4",
+  "ip_address": "172.31.0.5",
+  "networks": [
+   {
+    "network": "net-4",
+    "network_id": "",
+    "ip_address": "172.31.0.5",
+    "mac_address": "02:00:00:00:00:04"
+   }
+  ],
+  "cpu_percent": 0.01,
+  "memory_usage_bytes": 395354112,
+  "memory_usage_mb": 377.04,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 1.18,
+  "memory_display": "377.04 MiB / 31.10 GiB",
+  "network_rx_bytes": 2053491159,
+  "network_tx_bytes": 205422351,
+  "network_rx_bytes_per_sec": 25.2,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 2620596224,
+  "block_write_bytes": 94983843840,
+  "ports": [],
+  "port_mappings": [],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-4/data1",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "always",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-10-22T21:23:29Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a0000005",
+  "name": "app-5",
+  "image": "example/app-5:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks (healthy)",
+  "health": "healthy",
+  "network_mode": "net-4",
+  "ip_address": "172.31.0.6",
+  "networks": [
+   {
+    "network": "net-4",
+    "network_id": "",
+    "ip_address": "172.31.0.6",
+    "mac_address": "02:00:00:00:00:05"
+   }
+  ],
+  "cpu_percent": 0.04,
+  "memory_usage_bytes": 209768448,
+  "memory_usage_mb": 200.05,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.63,
+  "memory_display": "200.05 MiB / 31.10 GiB",
+  "network_rx_bytes": 213320441596,
+  "network_tx_bytes": 2330922178,
+  "network_rx_bytes_per_sec": 25.2,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 451756220416,
+  "block_write_bytes": 483951076864,
+  "ports": [
+   {
+    "private_port": 58264,
+    "public_port": 58264,
+    "type": "tcp"
+   },
+   {
+    "private_port": 58264,
+    "public_port": 58264,
+    "type": "udp"
+   },
+   {
+    "private_port": 8264,
+    "public_port": 8264,
+    "type": "tcp"
+   }
+  ],
+  "port_mappings": [
+   "58264:58264/tcp",
+   "58264:58264/udp",
+   "8264:8264/tcp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-5/data1",
+    "mode": "rw"
+   },
+   {
+    "container_path": "/data2",
+    "host_path": "/volume1/docker/app-5/data2",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "always",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-10-22T21:23:30Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "34298fba993d",
+  "name": "nas-agent",
+  "image": "ghcr.io/f3nn3x/nas-agent:0.1.1",
+  "version": "0.1.1",
+  "state": "running",
+  "status": "Up 45 seconds (healthy)",
+  "health": "healthy",
+  "network_mode": "host",
+  "ip_address": "",
+  "networks": [
+   {
+    "network": "host",
+    "network_id": "bf5b47f18d586968e0c54bd97d39fe16884fc51bc3c4780b5a9251b07600fe08",
+    "ip_address": ""
+   }
+  ],
+  "cpu_percent": 0,
+  "memory_usage_bytes": 8839168,
+  "memory_usage_mb": 8.43,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.03,
+  "memory_display": "8.43 MiB / 31.10 GiB",
+  "network_rx_bytes": 0,
+  "network_tx_bytes": 0,
+  "network_rx_bytes_per_sec": 0,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 0,
+  "block_write_bytes": 0,
+  "ports": [],
+  "port_mappings": [],
+  "volume_mappings": [
+   {
+    "container_path": "/var/run/docker.sock",
+    "host_path": "/var/run/docker.sock",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/host/Volume1",
+    "host_path": "/Volume1",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/host/etc/issue",
+    "host_path": "/etc/issue",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/host/proc",
+    "host_path": "/proc",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/host/sys",
+    "host_path": "/sys",
+    "mode": "ro"
+   }
+  ],
+  "restart_policy": "unless-stopped",
+  "uptime": "45 seconds",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-11-30T23:10:07Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a0000007",
+  "name": "app-7",
+  "image": "example/app-7:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks",
+  "network_mode": "net-5",
+  "ip_address": "172.31.0.7",
+  "networks": [
+   {
+    "network": "net-5",
+    "network_id": "",
+    "ip_address": "172.31.0.7",
+    "mac_address": "02:00:00:00:00:06"
+   }
+  ],
+  "cpu_percent": 0.17,
+  "memory_usage_bytes": 33562624,
+  "memory_usage_mb": 32.01,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.1,
+  "memory_display": "32.01 MiB / 31.10 GiB",
+  "network_rx_bytes": 435209245,
+  "network_tx_bytes": 491957862,
+  "network_rx_bytes_per_sec": 224.7,
+  "network_tx_bytes_per_sec": 268.5,
+  "block_read_bytes": 198938624,
+  "block_write_bytes": 3629056,
+  "ports": [],
+  "port_mappings": [],
+  "volume_mappings": [],
+  "restart_policy": "unless-stopped",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-09-09T21:52:56Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a0000008",
+  "name": "app-8",
+  "image": "example/app-8:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 34 hours (healthy)",
+  "health": "healthy",
+  "network_mode": "net-5",
+  "ip_address": "172.31.0.8",
+  "networks": [
+   {
+    "network": "net-5",
+    "network_id": "",
+    "ip_address": "172.31.0.8",
+    "mac_address": "02:00:00:00:00:07"
+   },
+   {
+    "network": "net-6",
+    "network_id": "",
+    "ip_address": "172.31.0.9",
+    "mac_address": "02:00:00:00:00:08"
+   }
+  ],
+  "cpu_percent": 0,
+  "memory_usage_bytes": 120193024,
+  "memory_usage_mb": 114.63,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.36,
+  "memory_display": "114.62 MiB / 31.10 GiB",
+  "network_rx_bytes": 59108121,
+  "network_tx_bytes": 7050074,
+  "network_rx_bytes_per_sec": 63,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 392974336,
+  "block_write_bytes": 1204224,
+  "ports": [
+   {
+    "private_port": 8787,
+    "public_port": 8787,
+    "type": "tcp"
+   },
+   {
+    "private_port": 8788,
+    "public_port": 8788,
+    "type": "tcp"
+   }
+  ],
+  "port_mappings": [
+   "8787:8787/tcp",
+   "8788:8788/tcp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-8/data1",
+    "mode": "rw"
+   },
+   {
+    "container_path": "/data2",
+    "host_path": "/volume1/docker/app-8/data2",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/data3",
+    "host_path": "/volume1/docker/app-8/data3",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/data4",
+    "host_path": "/volume1/docker/app-8/data4",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/data5",
+    "host_path": "/volume1/docker/app-8/data5",
+    "mode": "ro"
+   },
+   {
+    "container_path": "/data6",
+    "host_path": "/volume1/docker/app-8/data6",
+    "mode": "ro"
+   }
+  ],
+  "restart_policy": "unless-stopped",
+  "uptime": "34 hours",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-09-23T12:35:24Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a0000009",
+  "name": "app-9",
+  "image": "example/app-9:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks (healthy)",
+  "health": "healthy",
+  "network_mode": "net-6",
+  "ip_address": "172.31.0.10",
+  "networks": [
+   {
+    "network": "net-6",
+    "network_id": "",
+    "ip_address": "172.31.0.10",
+    "mac_address": "02:00:00:00:00:09"
+   }
+  ],
+  "cpu_percent": 0,
+  "memory_usage_bytes": 14237696,
+  "memory_usage_mb": 13.58,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.04,
+  "memory_display": "13.58 MiB / 31.10 GiB",
+  "network_rx_bytes": 49282872,
+  "network_tx_bytes": 49636345,
+  "network_rx_bytes_per_sec": 18.9,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 80896000,
+  "block_write_bytes": 96428032,
+  "ports": [],
+  "port_mappings": [],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-9/data1",
+    "mode": "ro"
+   }
+  ],
+  "restart_policy": "unless-stopped",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-09-23T12:35:22Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a000000a",
+  "name": "app-10",
+  "image": "example/app-10:latest",
+  "version": "",
+  "state": "exited",
+  "status": "Exited (255) 7 weeks ago",
+  "network_mode": "net-4",
+  "ip_address": "172.31.0.5",
+  "networks": [
+   {
+    "network": "net-4",
+    "network_id": "",
+    "ip_address": "172.31.0.5",
+    "mac_address": "02:00:00:00:00:0a"
+   }
+  ],
+  "cpu_percent": 0,
+  "memory_usage_bytes": 0,
+  "memory_usage_mb": 0,
+  "memory_limit_bytes": 0,
+  "memory_percent": 0,
+  "memory_display": "",
+  "network_rx_bytes": 0,
+  "network_tx_bytes": 0,
+  "network_rx_bytes_per_sec": 0,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 0,
+  "block_write_bytes": 0,
+  "ports": [
+   {
+    "private_port": 8080,
+    "public_port": 8080,
+    "type": "tcp"
+   }
+  ],
+  "port_mappings": [
+   "8080:8080/tcp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-10/data1",
+    "mode": "rw"
+   },
+   {
+    "container_path": "/data2",
+    "host_path": "/volume1/docker/app-10/data2",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "no",
+  "uptime": "",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-09-09T22:36:52Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a000000b",
+  "name": "app-11",
+  "image": "example/app-11:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 2 weeks (healthy)",
+  "health": "healthy",
+  "network_mode": "net-7",
+  "ip_address": "172.31.0.11",
+  "networks": [
+   {
+    "network": "net-7",
+    "network_id": "",
+    "ip_address": "172.31.0.11",
+    "mac_address": "02:00:00:00:00:0b"
+   }
+  ],
+  "cpu_percent": 0.02,
+  "memory_usage_bytes": 243838976,
+  "memory_usage_mb": 232.54,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 0.73,
+  "memory_display": "232.54 MiB / 31.10 GiB",
+  "network_rx_bytes": 764816722,
+  "network_tx_bytes": 78758705,
+  "network_rx_bytes_per_sec": 18.9,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 1215827968,
+  "block_write_bytes": 5090582528,
+  "ports": [
+   {
+    "private_port": 5055,
+    "public_port": 5055,
+    "type": "tcp"
+   }
+  ],
+  "port_mappings": [
+   "5055:5055/tcp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-11/data1",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "always",
+  "uptime": "2 weeks",
+  "restart_count": 0,
+  "update_status": "unknown",
+  "created": "2026-08-14T09:08:51Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ },
+ {
+  "id": "0000a000000c",
+  "name": "app-12",
+  "image": "example/app-12:latest",
+  "version": "",
+  "state": "running",
+  "status": "Up 12 days (healthy)",
+  "health": "healthy",
+  "network_mode": "net-8",
+  "ip_address": "172.31.0.12",
+  "networks": [
+   {
+    "network": "net-8",
+    "network_id": "",
+    "ip_address": "172.31.0.12",
+    "mac_address": "02:00:00:00:00:0c"
+   }
+  ],
+  "cpu_percent": 6.77,
+  "memory_usage_bytes": 539226112,
+  "memory_usage_mb": 514.25,
+  "memory_limit_bytes": 33391501312,
+  "memory_percent": 1.61,
+  "memory_display": "514.25 MiB / 31.10 GiB",
+  "network_rx_bytes": 33474981,
+  "network_tx_bytes": 5422,
+  "network_rx_bytes_per_sec": 25.2,
+  "network_tx_bytes_per_sec": 0,
+  "block_read_bytes": 1514430464,
+  "block_write_bytes": 9948286976,
+  "ports": [
+   {
+    "private_port": 7777,
+    "public_port": 7777,
+    "type": "tcp"
+   },
+   {
+    "private_port": 7777,
+    "public_port": 7777,
+    "type": "udp"
+   }
+  ],
+  "port_mappings": [
+   "7777:7777/tcp",
+   "7777:7777/udp"
+  ],
+  "volume_mappings": [
+   {
+    "container_path": "/data1",
+    "host_path": "/volume1/docker/app-12/data1",
+    "mode": "rw"
+   }
+  ],
+  "restart_policy": "always",
+  "uptime": "12 days",
+  "restart_count": 3,
+  "update_status": "unknown",
+  "created": "2026-09-09T22:39:24Z",
+  "timestamp": "2026-11-30T23:10:54.994661431Z"
+ }
+]

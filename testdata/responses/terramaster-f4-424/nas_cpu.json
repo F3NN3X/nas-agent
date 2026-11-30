@@ -1,0 +1,48 @@
+{
+ "model": "Intel(R) Core(TM) i3-N305",
+ "cores": 8,
+ "threads": 8,
+ "mhz": 1339.7,
+ "usage_percent": 1.3,
+ "per_core": [
+  {
+   "cpu": "cpu0",
+   "usage_percent": 1.4
+  },
+  {
+   "cpu": "cpu1",
+   "usage_percent": 1.4
+  },
+  {
+   "cpu": "cpu2",
+   "usage_percent": 1.2
+  },
+  {
+   "cpu": "cpu3",
+   "usage_percent": 1.4
+  },
+  {
+   "cpu": "cpu4",
+   "usage_percent": 1.6
+  },
+  {
+   "cpu": "cpu5",
+   "usage_percent": 1.6
+  },
+  {
+   "cpu": "cpu6",
+   "usage_percent": 1.6
+  },
+  {
+   "cpu": "cpu7",
+   "usage_percent": 1.6
+  }
+ ],
+ "load_average": {
+  "15m": 0.18,
+  "1m": 0.22,
+  "5m": 0.18
+ },
+ "temperature_celsius": 42,
+ "timestamp": "2026-11-30T23:10:55.994064543Z"
+}

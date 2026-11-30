@@ -1,0 +1,49 @@
+{
+ "state": "STARTED",
+ "used_percent": 31.77,
+ "free_bytes": 40913730637824,
+ "total_bytes": 59967969165312,
+ "used_bytes": 19052721762304,
+ "parity_valid": true,
+ "num_disks": 4,
+ "num_data_disks": 3,
+ "num_parity_disks": 1,
+ "timestamp": "2026-11-30T23:10:55.994064543Z",
+ "capacity_sampled_at": "2026-11-30T23:10:55.994064543Z",
+ "level": "raid5",
+ "degraded": false,
+ "redundancy_valid": true,
+ "pools": [
+  {
+   "name": "vg0",
+   "level": "raid5",
+   "level_source": "md",
+   "layout": "md+lvm",
+   "arrays": [
+    "md0"
+   ],
+   "md_levels": [
+    "raid5"
+   ],
+   "disks": [
+    "sda",
+    "sdb",
+    "sdc",
+    "sdd"
+   ],
+   "missing_disks": 0,
+   "state": "normal",
+   "degraded": false,
+   "parity_disks": 1,
+   "mismatch_count": 0,
+   "volumes": [
+    "/Volume1"
+   ],
+   "total_bytes": 59967969165312,
+   "used_bytes": 19052721762304,
+   "free_bytes": 40913730637824,
+   "raw_size_bytes": 59967972311040
+  }
+ ],
+ "platform": "terramaster"
+}

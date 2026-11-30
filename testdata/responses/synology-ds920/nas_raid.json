@@ -1,0 +1,161 @@
+[
+ {
+  "name": "md0",
+  "state": "active",
+  "array_state": "clean",
+  "level": "raid1",
+  "members": [
+   {
+    "device": "sata3p1",
+    "disk": "sata3",
+    "slot": 0,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata4p1",
+    "disk": "sata4",
+    "slot": 1,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata1p1",
+    "disk": "sata1",
+    "slot": 2,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata2p1",
+    "disk": "sata2",
+    "slot": 3,
+    "state": "in_sync"
+   }
+  ],
+  "raid_disks": 4,
+  "active_disks": 4,
+  "status_map": "UUUU",
+  "size_bytes": 2549940224,
+  "degraded": false,
+  "mismatch_count": 0,
+  "role": "system",
+  "volumes": [
+   "/"
+  ]
+ },
+ {
+  "name": "md1",
+  "state": "active",
+  "array_state": "clean",
+  "level": "raid1",
+  "members": [
+   {
+    "device": "sata4p2",
+    "disk": "sata4",
+    "slot": 0,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata3p2",
+    "disk": "sata3",
+    "slot": 1,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata1p2",
+    "disk": "sata1",
+    "slot": 2,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata2p2",
+    "disk": "sata2",
+    "slot": 3,
+    "state": "in_sync"
+   }
+  ],
+  "raid_disks": 4,
+  "active_disks": 4,
+  "status_map": "UUUU",
+  "size_bytes": 2147418112,
+  "degraded": false,
+  "mismatch_count": 0,
+  "role": "swap",
+  "volumes": []
+ },
+ {
+  "name": "md2",
+  "state": "active",
+  "array_state": "clean",
+  "level": "raid5",
+  "members": [
+   {
+    "device": "sata3p5",
+    "disk": "sata3",
+    "slot": 0,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata4p5",
+    "disk": "sata4",
+    "slot": 1,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata1p5",
+    "disk": "sata1",
+    "slot": 2,
+    "state": "in_sync"
+   },
+   {
+    "device": "sata2p5",
+    "disk": "sata2",
+    "slot": 3,
+    "state": "in_sync"
+   }
+  ],
+  "raid_disks": 4,
+  "active_disks": 4,
+  "status_map": "UUUU",
+  "size_bytes": 11987519864832,
+  "degraded": false,
+  "mismatch_count": 0,
+  "chunk_kb": 64,
+  "role": "data",
+  "pool": "vg1",
+  "lvm_volume_group": "vg1",
+  "volumes": [
+   "/volume1"
+  ]
+ },
+ {
+  "name": "md3",
+  "state": "active",
+  "array_state": "clean",
+  "level": "raid1",
+  "members": [
+   {
+    "device": "nvme1n1p5",
+    "disk": "nvme1n1",
+    "slot": 0,
+    "state": "in_sync"
+   },
+   {
+    "device": "nvme0n1p5",
+    "disk": "nvme0n1",
+    "slot": 1,
+    "state": "in_sync"
+   }
+  ],
+  "raid_disks": 2,
+  "active_disks": 2,
+  "status_map": "UU",
+  "size_bytes": 489123414016,
+  "degraded": false,
+  "mismatch_count": 0,
+  "role": "data",
+  "pool": "vg2",
+  "lvm_volume_group": "vg2",
+  "volumes": [
+   "/volume2"
+  ]
+ }
+]

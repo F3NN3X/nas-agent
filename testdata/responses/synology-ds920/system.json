@@ -1,0 +1,91 @@
+{
+ "hostname": "nas",
+ "version": "7.4.1-90080 Update 2",
+ "agent_version": "0.1.1",
+ "uptime_seconds": 12196,
+ "cpu_usage_percent": 3.3,
+ "cpu_model": "Intel(R) Celeron(R) J4125 CPU @ 2.00GHz",
+ "cpu_cores": 4,
+ "cpu_threads": 4,
+ "cpu_mhz": 2001,
+ "cpu_per_core_usage": {
+  "cpu0": 3.9,
+  "cpu1": 3.5,
+  "cpu2": 3.5,
+  "cpu3": 3.1
+ },
+ "cpu_temp_celsius": 35,
+ "ram_usage_percent": 55.4,
+ "ram_total_bytes": 12385910784,
+ "ram_used_bytes": 6865952768,
+ "ram_free_bytes": 185905152,
+ "ram_buffers_bytes": 37392384,
+ "ram_cached_bytes": 10200506368,
+ "swap_usage_percent": 0.1,
+ "swap_total_bytes": 9579704320,
+ "swap_used_bytes": 5722112,
+ "swap_free_bytes": 9573982208,
+ "server_model": "DS920+",
+ "motherboard_temp_celsius": null,
+ "kernel_version": "4.4.302+",
+ "temperatures": [
+  {
+   "name": "coretemp_Physical_id_0",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Physical id 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_0",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_1",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 1",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_2",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 2",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_3",
+   "value_celsius": 35,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 3",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  }
+ ],
+ "ram_used_mb": 6547.9,
+ "ram_total_mb": 11812.1,
+ "fans": [],
+ "timestamp": "2026-11-30T23:10:59.346610044Z",
+ "platform": "synology",
+ "os_name": "DSM",
+ "os_display": "DSM 7.4.1-90080 Update 2",
+ "load_average": [
+  0.46,
+  0.38,
+  0.31
+ ],
+ "ram_available_bytes": 5519958016
+}

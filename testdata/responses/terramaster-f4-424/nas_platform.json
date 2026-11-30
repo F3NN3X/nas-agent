@@ -1,0 +1,15 @@
+{
+ "platform": "terramaster",
+ "vendor": "TerraMaster",
+ "model": "F4-424 Pro",
+ "os_name": "TOS",
+ "os_version": "7.0.1341",
+ "version": "TOS 7.0.1341",
+ "kernel_version": "6.12.63+",
+ "arch": "x86_64",
+ "hostname": "nas",
+ "sources": [
+  "/etc/issue",
+  "/sys/class/dmi/id"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "platform": "synology",
+ "vendor": "Synology",
+ "model": "DS920+",
+ "os_name": "DSM",
+ "os_version": "7.4.1",
+ "build": "90080",
+ "update": "2",
+ "version": "DSM 7.4.1-90080 Update 2",
+ "kernel_version": "4.4.302+",
+ "hostname": "nas",
+ "sources": [
+  "/proc/sys/kernel/syno_hw_version",
+  "/etc.defaults/VERSION",
+  "/etc.defaults/synoinfo.conf"
+ ]
+}

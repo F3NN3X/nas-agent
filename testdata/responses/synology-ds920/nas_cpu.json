@@ -1,0 +1,32 @@
+{
+ "model": "Intel(R) Celeron(R) J4125 CPU @ 2.00GHz",
+ "cores": 4,
+ "threads": 4,
+ "mhz": 2001,
+ "usage_percent": 3.3,
+ "per_core": [
+  {
+   "cpu": "cpu0",
+   "usage_percent": 3.9
+  },
+  {
+   "cpu": "cpu1",
+   "usage_percent": 3.5
+  },
+  {
+   "cpu": "cpu2",
+   "usage_percent": 3.5
+  },
+  {
+   "cpu": "cpu3",
+   "usage_percent": 3.1
+  }
+ ],
+ "load_average": {
+  "15m": 0.31,
+  "1m": 0.46,
+  "5m": 0.38
+ },
+ "temperature_celsius": 35,
+ "timestamp": "2026-11-30T23:10:59.346610044Z"
+}

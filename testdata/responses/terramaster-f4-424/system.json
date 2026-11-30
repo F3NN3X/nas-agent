@@ -1,0 +1,193 @@
+{
+ "hostname": "nas",
+ "version": "7.0.1341",
+ "agent_version": "0.1.1",
+ "uptime_seconds": 1367762,
+ "cpu_usage_percent": 1.3,
+ "cpu_model": "Intel(R) Core(TM) i3-N305",
+ "cpu_cores": 8,
+ "cpu_threads": 8,
+ "cpu_mhz": 1339.7,
+ "cpu_per_core_usage": {
+  "cpu0": 1.4,
+  "cpu1": 1.4,
+  "cpu2": 1.2,
+  "cpu3": 1.4,
+  "cpu4": 1.6,
+  "cpu5": 1.6,
+  "cpu6": 1.6,
+  "cpu7": 1.6
+ },
+ "cpu_temp_celsius": 42,
+ "ram_usage_percent": 21.1,
+ "ram_total_bytes": 33391501312,
+ "ram_used_bytes": 7061610496,
+ "ram_free_bytes": 911310848,
+ "ram_buffers_bytes": 29573120,
+ "ram_cached_bytes": 26016239616,
+ "swap_usage_percent": 96.3,
+ "swap_total_bytes": 2045767680,
+ "swap_used_bytes": 1970274304,
+ "swap_free_bytes": 75493376,
+ "server_model": "F4-424 Pro",
+ "motherboard_temp_celsius": null,
+ "kernel_version": "6.12.63+",
+ "temperatures": [
+  {
+   "name": "acpitz_temp1",
+   "value_celsius": 27.8,
+   "sensor_type": "chipset",
+   "source": "acpitz"
+  },
+  {
+   "name": "nvme_Composite",
+   "value_celsius": 27.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Composite",
+   "max_celsius": 74.9,
+   "critical_celsius": 79.9
+  },
+  {
+   "name": "nvme_Sensor_1",
+   "value_celsius": 29.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Sensor 1",
+   "max_celsius": 65261.9
+  },
+  {
+   "name": "nvme_Sensor_2",
+   "value_celsius": 48.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Sensor 2",
+   "max_celsius": 65261.9
+  },
+  {
+   "name": "nvme_Sensor_3",
+   "value_celsius": 27.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Sensor 3",
+   "max_celsius": 65261.9
+  },
+  {
+   "name": "spd5118_temp1",
+   "value_celsius": 32.3,
+   "sensor_type": "other",
+   "source": "spd5118",
+   "max_celsius": 55,
+   "critical_celsius": 85
+  },
+  {
+   "name": "coretemp_Package_id_0",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Package id 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_0",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_1",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 1",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_2",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 2",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_3",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 3",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_4",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 4",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_5",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 5",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_6",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 6",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_7",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 7",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "thermal_acpitz",
+   "value_celsius": 27.8,
+   "sensor_type": "chipset",
+   "source": "thermal",
+   "label": "thermal_zone0"
+  },
+  {
+   "name": "thermal_x86_pkg_temp",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "thermal",
+   "label": "thermal_zone1"
+  }
+ ],
+ "ram_used_mb": 6734.5,
+ "ram_total_mb": 31844.6,
+ "fans": [],
+ "timestamp": "2026-11-30T23:10:55.994064543Z",
+ "platform": "terramaster",
+ "os_name": "TOS",
+ "os_display": "TOS 7.0.1341",
+ "load_average": [
+  0.22,
+  0.18,
+  0.18
+ ],
+ "ram_available_bytes": 26329890816,
+ "arch": "x86_64"
+}

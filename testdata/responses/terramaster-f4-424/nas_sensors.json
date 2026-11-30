@@ -1,0 +1,148 @@
+{
+ "temperatures": [
+  {
+   "name": "acpitz_temp1",
+   "value_celsius": 27.8,
+   "sensor_type": "chipset",
+   "source": "acpitz"
+  },
+  {
+   "name": "nvme_Composite",
+   "value_celsius": 27.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Composite",
+   "max_celsius": 74.9,
+   "critical_celsius": 79.9
+  },
+  {
+   "name": "nvme_Sensor_1",
+   "value_celsius": 29.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Sensor 1",
+   "max_celsius": 65261.9
+  },
+  {
+   "name": "nvme_Sensor_2",
+   "value_celsius": 48.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Sensor 2",
+   "max_celsius": 65261.9
+  },
+  {
+   "name": "nvme_Sensor_3",
+   "value_celsius": 27.9,
+   "sensor_type": "disk",
+   "source": "nvme",
+   "label": "Sensor 3",
+   "max_celsius": 65261.9
+  },
+  {
+   "name": "spd5118_temp1",
+   "value_celsius": 32.3,
+   "sensor_type": "other",
+   "source": "spd5118",
+   "max_celsius": 55,
+   "critical_celsius": 85
+  },
+  {
+   "name": "coretemp_Package_id_0",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Package id 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_0",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 0",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_1",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 1",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_2",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 2",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_3",
+   "value_celsius": 37,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 3",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_4",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 4",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_5",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 5",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_6",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 6",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "coretemp_Core_7",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "coretemp",
+   "label": "Core 7",
+   "max_celsius": 105,
+   "critical_celsius": 105
+  },
+  {
+   "name": "thermal_acpitz",
+   "value_celsius": 27.8,
+   "sensor_type": "chipset",
+   "source": "thermal",
+   "label": "thermal_zone0"
+  },
+  {
+   "name": "thermal_x86_pkg_temp",
+   "value_celsius": 42,
+   "sensor_type": "cpu",
+   "source": "thermal",
+   "label": "thermal_zone1"
+  }
+ ],
+ "fans": [],
+ "voltages": []
+}

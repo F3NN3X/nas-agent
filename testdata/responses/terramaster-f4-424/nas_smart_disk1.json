@@ -1,0 +1,199 @@
+{
+ "device": "/dev/sda",
+ "protocol": "ATA",
+ "type": "sat",
+ "model": "ST20000NT001-3MB101",
+ "model_family": "Seagate IronWolf Pro",
+ "serial_number": "SERIAL1",
+ "firmware_version": "EN01",
+ "capacity_bytes": 20000588955648,
+ "rotation_rate_rpm": 7200,
+ "passed": true,
+ "status": "PASSED",
+ "power_mode": "ACTIVE or IDLE",
+ "standby": false,
+ "temperature_celsius": 37,
+ "power_on_hours": 8710,
+ "power_cycle_count": 9,
+ "error_count": 0,
+ "attributes": {
+  "1": {
+   "id": 1,
+   "name": "Raw_Read_Error_Rate",
+   "value": 84,
+   "worst": 64,
+   "threshold": 44,
+   "raw_value": "232013827"
+  },
+  "10": {
+   "id": 10,
+   "name": "Spin_Retry_Count",
+   "value": 100,
+   "worst": 100,
+   "threshold": 97,
+   "raw_value": "0"
+  },
+  "12": {
+   "id": 12,
+   "name": "Power_Cycle_Count",
+   "value": 100,
+   "worst": 100,
+   "threshold": 20,
+   "raw_value": "9"
+  },
+  "18": {
+   "id": 18,
+   "name": "Head_Health",
+   "value": 100,
+   "worst": 100,
+   "threshold": 50,
+   "raw_value": "0"
+  },
+  "187": {
+   "id": 187,
+   "name": "Reported_Uncorrect",
+   "value": 100,
+   "worst": 100,
+   "threshold": 0,
+   "raw_value": "0"
+  },
+  "188": {
+   "id": 188,
+   "name": "Command_Timeout",
+   "value": 100,
+   "worst": 100,
+   "threshold": 0,
+   "raw_value": "0 0 0"
+  },
+  "190": {
+   "id": 190,
+   "name": "Airflow_Temperature_Cel",
+   "value": 63,
+   "worst": 47,
+   "threshold": 0,
+   "raw_value": "37 (Min/Max 28/38)"
+  },
+  "192": {
+   "id": 192,
+   "name": "Power-Off_Retract_Count",
+   "value": 100,
+   "worst": 100,
+   "threshold": 0,
+   "raw_value": "7"
+  },
+  "193": {
+   "id": 193,
+   "name": "Load_Cycle_Count",
+   "value": 100,
+   "worst": 100,
+   "threshold": 0,
+   "raw_value": "372"
+  },
+  "194": {
+   "id": 194,
+   "name": "Temperature_Celsius",
+   "value": 37,
+   "worst": 45,
+   "threshold": 0,
+   "raw_value": "37 (0 15 0 0 0)"
+  },
+  "197": {
+   "id": 197,
+   "name": "Current_Pending_Sector",
+   "value": 100,
+   "worst": 100,
+   "threshold": 0,
+   "raw_value": "0"
+  },
+  "198": {
+   "id": 198,
+   "name": "Offline_Uncorrectable",
+   "value": 100,
+   "worst": 100,
+   "threshold": 0,
+   "raw_value": "0"
+  },
+  "199": {
+   "id": 199,
+   "name": "UDMA_CRC_Error_Count",
+   "value": 200,
+   "worst": 200,
+   "threshold": 0,
+   "raw_value": "0"
+  },
+  "200": {
+   "id": 200,
+   "name": "Pressure_Limit",
+   "value": 100,
+   "worst": 100,
+   "threshold": 1,
+   "raw_value": "0"
+  },
+  "240": {
+   "id": 240,
+   "name": "Head_Flying_Hours",
+   "value": 100,
+   "worst": 100,
+   "threshold": 0,
+   "raw_value": "8699h+50m+11.817s"
+  },
+  "241": {
+   "id": 241,
+   "name": "Total_LBAs_Written",
+   "value": 100,
+   "worst": 253,
+   "threshold": 0,
+   "raw_value": "62804097991"
+  },
+  "242": {
+   "id": 242,
+   "name": "Total_LBAs_Read",
+   "value": 100,
+   "worst": 253,
+   "threshold": 0,
+   "raw_value": "126463045426"
+  },
+  "3": {
+   "id": 3,
+   "name": "Spin_Up_Time",
+   "value": 91,
+   "worst": 90,
+   "threshold": 0,
+   "raw_value": "0"
+  },
+  "4": {
+   "id": 4,
+   "name": "Start_Stop_Count",
+   "value": 100,
+   "worst": 100,
+   "threshold": 20,
+   "raw_value": "15"
+  },
+  "5": {
+   "id": 5,
+   "name": "Reallocated_Sector_Ct",
+   "value": 100,
+   "worst": 100,
+   "threshold": 10,
+   "raw_value": "0"
+  },
+  "7": {
+   "id": 7,
+   "name": "Seek_Error_Rate",
+   "value": 87,
+   "worst": 60,
+   "threshold": 45,
+   "raw_value": "506778835"
+  },
+  "9": {
+   "id": 9,
+   "name": "Power_On_Hours",
+   "value": 91,
+   "worst": 91,
+   "threshold": 0,
+   "raw_value": "8710"
+  }
+ },
+ "exit_status": 0,
+ "checked_at": "2026-11-30T23:10:11.115561961Z"
+}

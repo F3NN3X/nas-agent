@@ -17,7 +17,7 @@ sensors and per-container CPU and memory.
 - Optional bearer token (`API_TOKEN`), sent the same way as to the Unraid agent: `Authorization: Bearer <token>`.
 - Health endpoint, image `HEALTHCHECK`, JSON logs.
 
-Image: `ghcr.io/f3nn3x/nas-agent` (`:latest`, `:0.1.0`, `:v0.1.0`).
+Image: `ghcr.io/f3nn3x/nas-agent`: `:latest`, and `:X.Y.Z` / `:vX.Y.Z` per release (e.g. `:0.1.2`). Pin a version in production.
 
 ## Deploy on Synology DSM 7.x (Container Manager)
 
@@ -89,9 +89,15 @@ Token: the `API_TOKEN` from `.env`, as the connection's credential. The client s
 | `cap_add: SYS_ADMIN` + `/dev/nvmeXn1` | SMART on NVMe drives (the kernel only allows NVMe admin commands with `CAP_SYS_ADMIN`) |
 | `privileged: true` | The fallback when the above isn't enough on your box. It also lets the agent read host files through `/proc/1/root` without the extra mounts. |
 
-The least privilege that works is the default in both compose files. On a DS920+ (DSM 7.4, kernel 4.4) and an
-F4-424 Pro (TOS 7, kernel 6.12), `--device` per disk with `SYS_RAWIO` reads SATA SMART. `SYS_ADMIN` is only needed
-for NVMe. Without the devices, everything except SMART still works; `/api/v1/disks` then says why in `smart_error`.
+The least privilege that works is the default in both compose files, tested on two boxes:
+
+| Box | Disks | What SMART needed |
+| --- | --- | --- |
+| DS920+, DSM 7.4.1, kernel 4.4, Docker 24 | 4 SATA (`sata1`–`sata4`), 2 M.2 NVMe (`nvme0n1`, `nvme1n1`) | `devices:` for all six, `SYS_RAWIO` (SATA) and `SYS_ADMIN` (NVMe) |
+| F4-424 Pro, TOS 7.0, kernel 6.12, Docker 29 | 4 SATA (`sda`–`sdd`), internal system NVMe SSD (named `sdza` by TOS) | `devices:` for all five, `SYS_RAWIO` (SATA) and `SYS_ADMIN` (the NVMe system SSD, read with `-d nvme`) |
+
+Neither needed `privileged`. Without the devices or capabilities, everything except SMART still works, and
+`/api/v1/disks` says why in `smart_error`.
 
 ### Settings (environment)
 
@@ -163,40 +169,44 @@ All `GET`. Errors use the Unraid agent's shape: `{"success": false, "error_code"
 | `/api/v1/nas/network` | Physical interfaces only |
 | `/api/v1/nas/sensors` | hwmon and thermal-zone temperatures, fans, voltages |
 
-Example shapes, abbreviated, from a DS920+ (redacted). Full recorded responses from a DS920+ and an F4-424 Pro are
-in [`testdata/responses`](testdata/responses).
+Example shapes, abbreviated, from a DS920+ running nas-agent 0.1.1 (redacted). The full recorded responses of every
+route, from that DS920+ and from an F4-424 Pro, are in [`testdata/responses`](testdata/responses).
 
 ```jsonc
 // GET /api/v1/system
-{ "hostname": "nas", "version": "7.4.1-90080 Update 2", "agent_version": "0.1.0", "uptime_seconds": 8000,
-  "cpu_usage_percent": 6.3, "cpu_model": "Intel(R) Celeron(R) J4125 CPU @ 2.00GHz", "cpu_cores": 4, "cpu_threads": 4,
-  "cpu_per_core_usage": { "cpu0": 5.1, "…": 0 }, "cpu_temp_celsius": 39, "ram_usage_percent": 41.2,
-  "ram_total_bytes": 20000000000, "server_model": "DS920+", "motherboard_temp_celsius": null,
-  "temperatures": [ { "name": "coretemp_Package_id_0", "value_celsius": 39, "sensor_type": "cpu", "source": "coretemp" } ],
+{ "hostname": "nas", "version": "7.4.1-90080 Update 2", "agent_version": "0.1.1", "uptime_seconds": 12196,
+  "cpu_usage_percent": 3.3, "cpu_model": "Intel(R) Celeron(R) J4125 CPU @ 2.00GHz", "cpu_cores": 4, "cpu_threads": 4,
+  "cpu_per_core_usage": { "cpu0": 4.1, "cpu1": 2, "cpu2": 3, "cpu3": 4 }, "cpu_temp_celsius": 35,
+  "ram_usage_percent": 55.4, "ram_total_bytes": 12385910784, "server_model": "DS920+", "motherboard_temp_celsius": null,
+  "temperatures": [ { "name": "coretemp_Physical_id_0", "value_celsius": 35, "sensor_type": "cpu", "source": "coretemp",
+                      "label": "Physical id 0", "max_celsius": 105, "critical_celsius": 105 } ],
   "fans": [], "platform": "synology", "os_name": "DSM", "os_display": "DSM 7.4.1-90080 Update 2",
-  "load_average": [0.4, 0.5, 0.6], "timestamp": "…" }
+  "load_average": [0.46, 0.38, 0.31], "timestamp": "2026-11-30T23:10:59Z" }
 
 // GET /api/v1/array
-{ "state": "STARTED", "used_percent": 61.5, "free_bytes": 4600000000000, "total_bytes": 12400000000000,
-  "parity_valid": true, "num_disks": 6, "num_data_disks": 5, "num_parity_disks": 1, "level": "mixed",
-  "degraded": false, "redundancy_valid": true,
+{ "state": "STARTED", "used_percent": 25, "free_bytes": 8983075463168, "total_bytes": 11976774008832,
+  "used_bytes": 2993698545664, "parity_valid": true, "num_disks": 6, "num_data_disks": 5, "num_parity_disks": 1,
+  "capacity_sampled_at": "2026-11-30T23:10:59Z", "level": "mixed", "degraded": false, "redundancy_valid": true,
+  "platform": "synology",
   "pools": [ { "name": "vg1", "level": "raid5", "level_source": "md", "layout": "md+lvm", "arrays": ["md2"],
-               "disks": ["sata1","sata2","sata3","sata4"], "state": "normal", "parity_disks": 1, "volumes": ["/volume1"] },
-             { "name": "vg2", "level": "raid1", "arrays": ["md3"], "disks": ["nvme0n1","nvme1n1"], "volumes": ["/volume2"] } ] }
+               "md_levels": ["raid5"], "disks": ["sata1", "sata2", "sata3", "sata4"], "missing_disks": 0, "state": "normal",
+               "degraded": false, "parity_disks": 1, "mismatch_count": 0, "volumes": ["/volume1"],
+               "total_bytes": 11507763576832, "used_bytes": 2941256806400, "free_bytes": 8566506770432 },
+             { "name": "vg2", "level": "raid1", "arrays": ["md3"], "disks": ["nvme0n1", "nvme1n1"], "volumes": ["/volume2"], "…": "…" } ] }
 
 // GET /api/v1/disks (one entry)
 { "id": "ST4000VN008-2DR166_SERIAL1", "device": "sata1", "name": "disk1", "status": "DISK_OK", "size_bytes": 4000787030016,
-  "temperature_celsius": 33, "smart_status": "PASSED", "smart_errors": 0, "role": "data", "spin_state": "active",
+  "temperature_celsius": 28, "smart_status": "PASSED", "smart_errors": 0, "role": "data", "spin_state": "active",
   "smart_attributes": { "5": { "id": 5, "name": "Reallocated_Sector_Ct", "value": 100, "worst": 100, "threshold": 10, "raw_value": "0" } },
-  "power_on_hours": 30000, "read_bytes": 912345678848, "write_bytes": 334455667788, "read_bytes_per_sec": 0,
-  "write_bytes_per_sec": 40960, "io_utilization_percent": 0.4, "transport": "sata", "rotational": true,
-  "pool": "vg1", "arrays": ["md0","md1","md2"], "timestamp": "…" }
+  "power_on_hours": 41983, "read_bytes": 1485652992, "write_bytes": 3799756288, "read_bytes_per_sec": 69579.7,
+  "write_bytes_per_sec": 224701.4, "io_utilization_percent": 10.7, "transport": "sata", "rotational": true,
+  "pool": "vg1", "arrays": ["md0", "md1", "md2"], "timestamp": "2026-11-30T23:10:59Z" }
 
-// GET /api/v1/nas/raid (one entry, rebuilding)
-{ "name": "md0", "state": "active", "level": "raid5", "members": [ { "device": "sde4", "disk": "sde", "slot": 4, "state": "rebuilding" } ],
-  "raid_disks": 4, "active_disks": 3, "status_map": "UUU_", "degraded": true, "missing_disks": 1,
-  "sync_action": "recovery", "sync_progress_percent": 12.6, "sync_finish_minutes": 1440.5, "sync_speed_kb_per_sec": 197312,
-  "role": "data", "pool": "vg0", "volumes": ["/Volume1"] }
+// GET /api/v1/nas/raid (one entry, from a test fixture: RAID 5 rebuilding onto a replacement disk)
+{ "name": "md0", "state": "active", "level": "raid5", "members": [ { "device": "sdc4", "disk": "sdc", "slot": 3, "state": "faulty", "faulty": true },
+  { "device": "sde4", "disk": "sde", "slot": 4, "state": "rebuilding" } ], "raid_disks": 4, "active_disks": 3,
+  "status_map": "UUU_", "degraded": true, "missing_disks": 1, "sync_action": "recovery", "sync_progress_percent": 12.6,
+  "sync_finish_minutes": 1440.5, "sync_speed_kb_per_sec": 197312, "role": "data", "pool": "vg0", "volumes": ["/Volume1"] }
 ```
 
 ### Unraid plugin fields covered

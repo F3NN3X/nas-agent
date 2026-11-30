@@ -191,6 +191,9 @@ func TestSensorsOldKernelLayout(t *testing.T) {
 	if cpu := CPUTemp(s.Temperatures); cpu == nil || *cpu != 52 {
 		t.Errorf("cpu temp = %v", cpu)
 	}
+	if v := CPUTemp([]Temperature{{SensorType: "cpu", Label: "Core 0", Value: 60}, {SensorType: "cpu", Label: "Physical id 0", Value: 41}}); v == nil || *v != 41 {
+		t.Errorf("kernel 4.4 package sensor = %v", v)
+	}
 	if b := BoardTemp(s.Temperatures); b == nil || *b != 36 {
 		t.Errorf("board temp = %v", b)
 	}
