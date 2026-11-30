@@ -157,7 +157,11 @@ func (c *Collector) collectSmart() {
 	results := map[string]SMART{}
 	errs := map[string]string{}
 	for _, d := range names {
-		s, err := c.cfg.Smart.Run(context.Background(), filepath.Join(c.cfg.Paths.Dev, d))
+		devType := ""
+		if !strings.HasPrefix(d, "nvme") && transportOf(c.cfg.Paths.Sys, d) == "nvme" {
+			devType = "nvme"
+		}
+		s, err := c.cfg.Smart.Run(context.Background(), filepath.Join(c.cfg.Paths.Dev, d), devType)
 		if err != nil {
 			errs[d] = err.Error()
 			continue
@@ -431,6 +435,16 @@ func (c *Collector) collect() {
 			nics = append(nics, ni)
 		}
 		sort.Slice(nics, func(i, j int) bool { return naturalLess(nics[i].Name, nics[j].Name) })
+		// DSM's Open vSwitch bridge ovs_ethN carries ethN's address but reports no speed: give it the port's.
+		for i := range nics {
+			if port, ok := strings.CutPrefix(nics[i].Name, "ovs_"); ok && nics[i].Speed == 0 {
+				for _, o := range nics {
+					if o.Name == port {
+						nics[i].Speed = o.Speed
+					}
+				}
+			}
+		}
 		c.prevNet, c.prevNetAt = devs, now
 		ok("network")
 	} else {
@@ -705,6 +719,8 @@ func transportOf(sys, d string) string {
 	target, err := filepath.EvalSymlinks(filepath.Join(sys, "block", d))
 	if err == nil {
 		switch {
+		case strings.Contains(target, "/nvme/"):
+			return "nvme" // an NVMe drive under another name (TOS's internal sdza)
 		case strings.Contains(target, "/usb"):
 			return "usb"
 		case strings.Contains(target, "/ata"):

@@ -206,9 +206,14 @@ type SmartRunner struct {
 }
 
 // Run reads one disk without waking it: -n standby makes smartctl give up (exit bit 1) on a sleeping disk.
-func (r SmartRunner) Run(ctx context.Context, devPath string) (SMART, error) {
+// devType forces smartctl's -d (nvme for an NVMe drive the OS names like a SCSI disk, as TOS does with sdza).
+func (r SmartRunner) Run(ctx context.Context, devPath, devType string) (SMART, error) {
 	args := []string{"-j", "-a", "-n", "standby"}
-	if r.DeviceType != "" && !strings.HasPrefix(baseName(devPath), "nvme") {
+	nvme := devType == "nvme" || strings.HasPrefix(baseName(devPath), "nvme")
+	switch {
+	case devType != "":
+		args = append(args, "-d", devType)
+	case r.DeviceType != "" && !nvme:
 		args = append(args, "-d", r.DeviceType)
 	}
 	args = append(args, devPath)
@@ -229,7 +234,7 @@ func (r SmartRunner) Run(ctx context.Context, devPath string) (SMART, error) {
 	}
 	if s.Passed == nil && code&(1<<2) != 0 && strings.Contains(strings.Join(s.Messages, " "), "Permission denied") {
 		hint := "smartctl was refused: give the container CAP_SYS_RAWIO (SATA/SAS)"
-		if strings.HasPrefix(baseName(devPath), "nvme") {
+		if nvme {
 			hint = "smartctl was refused: NVMe health needs CAP_SYS_ADMIN (or a privileged container)"
 		}
 		return s, errors.New(hint)

@@ -110,14 +110,19 @@ func TestSynologyDS920(t *testing.T) {
 	}
 
 	kinds := map[string]string{}
+	speed := map[string]int{}
 	for _, n := range s.Network {
 		kinds[n.Name] = n.Kind
+		speed[n.Name] = n.Speed
 		if strings.HasPrefix(n.Name, "docker") && n.Name != "docker0" {
 			t.Errorf("container veth %s listed", n.Name)
 		}
 	}
 	if kinds["eth0"] != "physical" || kinds["ovs_eth0"] != "bridge" || kinds["lo"] != "loopback" {
 		t.Errorf("nic kinds = %v", kinds)
+	}
+	if speed["eth0"] != 1000 || speed["ovs_eth0"] != 1000 || speed["eth1"] != 0 {
+		t.Errorf("speeds = %v (ovs_eth0 takes eth0's; eth1 is down and reads 65535)", speed)
 	}
 }
 
@@ -145,8 +150,8 @@ func TestTerraMasterF4424(t *testing.T) {
 			t.Errorf("disk%d = %s %q", i+1, d.Device, d.Model)
 		}
 	}
-	if d := diskByName(t, s, "sdza"); d.Role != "system" {
-		t.Errorf("sdza role %q", d.Role)
+	if d := diskByName(t, s, "sdza"); d.Role != "system" || d.Transport != "nvme" {
+		t.Errorf("sdza role %q transport %q (it's an NVMe drive under a SCSI-style name)", d.Role, d.Transport)
 	}
 	if s.System.CPUTemp == nil || len(s.Sensors.Temperatures) < 5 {
 		t.Errorf("temps %v %d", s.System.CPUTemp, len(s.Sensors.Temperatures))

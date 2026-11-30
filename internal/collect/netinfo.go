@@ -27,7 +27,8 @@ func ReadNIC(sys, name string) NICInfo {
 	var n NICInfo
 	n.MAC, _ = host.ReadString(filepath.Join(dir, "address"))
 	n.State, _ = host.ReadString(filepath.Join(dir, "operstate"))
-	if v, ok := host.ReadInt(filepath.Join(dir, "speed")); ok && v > 0 {
+	// A link that's down reads -1 or 65535 (SPEED_UNKNOWN in a u16) on some drivers.
+	if v, ok := host.ReadInt(filepath.Join(dir, "speed")); ok && v > 0 && v != 65535 && v != 4294967295 {
 		n.SpeedMbps = int(v)
 	}
 	if v, ok := host.ReadInt(filepath.Join(dir, "mtu")); ok {

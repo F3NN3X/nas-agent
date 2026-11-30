@@ -1,9 +1,10 @@
 # nas-agent on TerraMaster TOS 6/7 (Docker Manager > Compose, or `docker compose up -d` over SSH).
 # Put this file and a .env (see ../example.env) in /Volume1/docker/nas-agent.
 #
-# Least privilege: the disks are passed one by one and the container gets only CAP_SYS_RAWIO (SATA SMART). TOS
-# names disks sda, sdb, ... (`ls /sys/block` over SSH; sdza is the internal system SSD). Add CAP_SYS_ADMIN and the
-# /dev/nvmeXn1 devices if you have M.2 drives. A device listed here that doesn't exist stops the container from starting.
+# Least privilege: the disks are passed one by one and the container gets CAP_SYS_RAWIO (SATA SMART) and
+# CAP_SYS_ADMIN (NVMe SMART: TOS's internal system SSD, sdza, is an NVMe drive, as are M.2 drives). TOS names disks
+# sda, sdb, ... (`ls /sys/block` over SSH). Drop SYS_ADMIN if you don't need the SSDs' health.
+# A device listed here that doesn't exist stops the container from starting.
 # If SMART still reads nothing, replace devices and cap_add with `privileged: true`.
 services:
   nas-agent:
@@ -19,6 +20,7 @@ services:
       PORT: "8043"
     cap_add:
       - SYS_RAWIO
+      - SYS_ADMIN
     devices:
       - /dev/sda
       - /dev/sdb

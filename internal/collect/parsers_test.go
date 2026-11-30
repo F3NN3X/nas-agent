@@ -225,12 +225,12 @@ func TestSmartRunnerStandby(t *testing.T) {
 	fixture, _ := filepath.Abs(filepath.Join("..", "..", "testdata", "smartctl", "ata-standby.json"))
 	script := filepath.Join(dir, "smartctl")
 	must(t, os.WriteFile(script, []byte("#!/bin/sh\ncat '"+fixture+"'\nexit 2\n"), 0o755))
-	s, err := SmartRunner{Path: script, Timeout: 5 * time.Second}.Run(t.Context(), "/dev/sata2")
+	s, err := SmartRunner{Path: script, Timeout: 5 * time.Second}.Run(t.Context(), "/dev/sata2", "")
 	if err != nil || !s.Standby || s.Status != "STANDBY" {
 		t.Errorf("run = %+v, %v", s, err)
 	}
 	must(t, os.WriteFile(script, []byte("#!/bin/sh\necho '{\"smartctl\":{\"exit_status\":2,\"messages\":[{\"string\":\"Smartctl open device: /dev/sdx failed: Permission denied\"}]}}'\nexit 2\n"), 0o755))
-	if _, err := (SmartRunner{Path: script, Timeout: 5 * time.Second}).Run(t.Context(), "/dev/sdx"); err == nil || !strings.Contains(err.Error(), "Permission denied") {
+	if _, err := (SmartRunner{Path: script, Timeout: 5 * time.Second}).Run(t.Context(), "/dev/sdx", ""); err == nil || !strings.Contains(err.Error(), "Permission denied") {
 		t.Errorf("open failure = %v", err)
 	}
 }

@@ -214,7 +214,8 @@ func Volumes(mounts []Mount, tree *BlockTree) []Volume {
 	byDev := map[string]Volume{}
 	var order []string
 	for _, m := range mounts {
-		if !realFS[m.FSType] || !strings.HasPrefix(m.Source, "/dev/") || strings.HasPrefix(m.Source, "/dev/loop") {
+		if !realFS[m.FSType] || !strings.HasPrefix(m.Source, "/dev/") || strings.HasPrefix(m.Source, "/dev/loop") ||
+			strings.HasPrefix(m.MountPoint, "/tmp/") || strings.HasPrefix(m.MountPoint, "/run/") {
 			continue
 		}
 		dev := tree.Resolve(m.Source, m.MajMin)
@@ -281,7 +282,10 @@ func Statfs(v *Volume, p host.Paths) {
 	if v.MountPoint == "/" && p.Root != "/" {
 		candidates = []string{filepath.Join(p.Proc, "1", "root")} // the host's root, not the container's
 	}
-	last := "not mounted in the container"
+	last := "not mounted in the container (mount it at " + filepath.Join(p.Root, v.MountPoint) + ":ro)"
+	if v.MountPoint == "/" {
+		last = "the host's root filesystem is only readable from a privileged container"
+	}
 	for _, c := range candidates {
 		var st syscall.Stat_t
 		if err := syscall.Stat(c, &st); err != nil {
