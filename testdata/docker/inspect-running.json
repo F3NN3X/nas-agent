@@ -1,0 +1,1 @@
+{"Id":"3f1c0a9b8e7d","RestartCount":2,"State":{"Status":"running","StartedAt":"2026-11-28T10:00:00Z","Health":{"Status":"healthy"}},"HostConfig":{"RestartPolicy":{"Name":"unless-stopped"}}}

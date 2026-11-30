@@ -1,0 +1,7 @@
+Personalities : [raid6] [raid5] [raid4] 
+md127 : active raid6 sdf1[5] sde1[4] sdd1[3] sdc1[2] sdb1[1] sda1[0]
+      31255576576 blocks super 1.2 level 6, 512k chunk, algorithm 2 [6/6] [UUUUUU]
+      [=======>.............]  resync = 38.2% (2985117696/7813894144) finish=402.3min speed=200012K/sec
+      bitmap: 30/59 pages [120KB], 65536KB chunk
+
+unused devices: <none>

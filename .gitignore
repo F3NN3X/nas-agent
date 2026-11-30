@@ -1,0 +1,5 @@
+/nas-agent
+/dist/
+.env
+*.env
+!deploy/**/example.env

@@ -1,0 +1,6 @@
+{"read":"2026-11-30T12:00:01Z","preread":"2026-11-30T12:00:00Z",
+ "cpu_stats":{"cpu_usage":{"total_usage":200000000000,"percpu_usage":[50000000000,50000000000,50000000000,50000000000]},"system_cpu_usage":4000000000000,"online_cpus":4},
+ "precpu_stats":{"cpu_usage":{"total_usage":199500000000},"system_cpu_usage":3996000000000},
+ "memory_stats":{"usage":734003200,"limit":8192000000,"stats":{"total_inactive_file":209715200,"cache":314572800}},
+ "networks":{"eth0":{"rx_bytes":1048576,"tx_bytes":524288}},
+ "blkio_stats":{"io_service_bytes_recursive":[{"major":8,"minor":0,"op":"Read","value":4096000},{"major":8,"minor":0,"op":"Write","value":8192000},{"major":8,"minor":0,"op":"Total","value":12288000}]}}

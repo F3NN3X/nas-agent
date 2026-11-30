@@ -1,0 +1,1298 @@
+=== f /proc/mdstat
+Personalities : [raid1] [raid6] [raid5] [raid4] [raidF1] 
+md2 : active raid5 sata3p5[0] sata2p5[3] sata1p5[2] sata4p5[1]
+      11706562368 blocks super 1.2 level 5, 64k chunk, algorithm 2 [4/4] [UUUU]
+      
+md3 : active raid1 nvme1n1p5[0] nvme0n1p5[1]
+      477659584 blocks super 1.2 [2/2] [UU]
+      
+md1 : active raid1 sata4p2[0] sata2p2[3] sata1p2[2] sata3p2[1]
+      2097088 blocks [4/4] [UUUU]
+      
+md0 : active raid1 sata3p1[0] sata2p1[3] sata1p1[2] sata4p1[1]
+      2490176 blocks [4/4] [UUUU]
+      
+unused devices: <none>
+
+=== f /proc/diskstats
+   1       0 ram0 0 0 0 0 0 0 0 0 0 0 0
+   1       1 ram1 0 0 0 0 0 0 0 0 0 0 0
+   1       2 ram2 0 0 0 0 0 0 0 0 0 0 0
+   1       3 ram3 0 0 0 0 0 0 0 0 0 0 0
+   1       4 ram4 0 0 0 0 0 0 0 0 0 0 0
+   1       5 ram5 0 0 0 0 0 0 0 0 0 0 0
+   1       6 ram6 0 0 0 0 0 0 0 0 0 0 0
+   1       7 ram7 0 0 0 0 0 0 0 0 0 0 0
+   1       8 ram8 0 0 0 0 0 0 0 0 0 0 0
+   1       9 ram9 0 0 0 0 0 0 0 0 0 0 0
+   1      10 ram10 0 0 0 0 0 0 0 0 0 0 0
+   1      11 ram11 0 0 0 0 0 0 0 0 0 0 0
+   1      12 ram12 0 0 0 0 0 0 0 0 0 0 0
+   1      13 ram13 0 0 0 0 0 0 0 0 0 0 0
+   1      14 ram14 0 0 0 0 0 0 0 0 0 0 0
+   1      15 ram15 0 0 0 0 0 0 0 0 0 0 0
+ 259       0 nvme0n1 734 1 31560 135 35813 1007 1201831 159502 0 3011 159635
+ 259       1 nvme0n1p1 30 0 170 3 0 0 0 0 0 3 3
+ 259       2 nvme0n1p2 30 0 170 2 0 0 0 0 0 2 2
+ 259       3 nvme0n1p3 44 0 212 2 0 0 0 0 0 2 2
+ 259       4 nvme0n1p5 585 1 30048 117 35512 1007 1201767 159396 0 2888 159511
+ 259       5 nvme1n1 10108 1 276878 1061 35806 1014 1201831 1515515 0 7861 1516569
+ 259       6 nvme1n1p1 36 0 204 4 0 0 0 0 0 4 4
+ 259       7 nvme1n1p2 36 0 204 0 0 0 0 0 0 0 0
+ 259       8 nvme1n1p3 48 0 216 4 0 0 0 0 0 4 4
+ 259       9 nvme1n1p5 9947 1 275326 1047 35505 1014 1201767 1515405 0 7739 1516444
+   8      16 sata2 52352 113124 2329392 2215975 104663 736185 6712154 3327632 0 586244 5549048
+   8      17 sata2p1 2632 130 165986 35776 8017 14367 223000 276959 0 79456 312730
+   8      18 sata2p2 155 0 1282 600 5 0 40 79 0 678 678
+   8      21 sata2p5 49396 112991 2154252 2178724 92384 721818 6489050 2914490 0 423199 5098644
+   8       0 sata1 60676 126872 2587578 2651949 111812 756699 6933730 3869635 0 635969 6528651
+   8       1 sata1p1 3361 96 253414 57027 8032 14332 223000 500524 0 96356 557553
+   8       2 sata1p2 163 0 1260 948 5 0 40 99 0 978 1047
+   8       5 sata1p5 56970 126776 2324504 2593034 99514 742367 6710626 3238343 0 478073 5838231
+   8      32 sata3 75824 137394 3699608 3046880 110677 759881 6950594 3888054 0 711893 6943304
+   8      33 sata3p1 20128 321 1293242 144462 7880 14443 223000 480638 0 164250 625125
+   8      34 sata3p2 154 0 1178 1291 5 0 40 53 0 1318 1344
+   8      37 sata3p5 55367 137071 2397052 2900147 98533 745438 6727490 3239630 0 498273 6148049
+   8      48 sata4 71423 148675 3008988 3336191 116033 777616 7135138 4640406 0 713831 7983790
+   8      49 sata4p1 8355 142 453564 82180 8006 14351 223000 502971 0 116466 585149
+   8      50 sata4p2 214 0 3298 888 5 0 40 56 0 898 943
+   8      53 sata4p5 62683 148532 2544254 3252227 103765 763265 6912034 3953836 0 497065 7213228
+   9       0 md0 34618 0 2161304 345813 21737 0 216080 2428544 0 188026 2774433
+   7       0 loop0 5 0 10 0 16 0 2060 0 0 0 0
+   7       1 loop1 0 0 0 0 0 0 0 0 0 0 0
+   7       2 loop2 0 0 0 0 0 0 0 0 0 0 0
+   7       3 loop3 0 0 0 0 0 0 0 0 0 0 0
+   7       4 loop4 0 0 0 0 0 0 0 0 0 0 0
+   7       5 loop5 0 0 0 0 0 0 0 0 0 0 0
+   7       6 loop6 0 0 0 0 0 0 0 0 0 0 0
+   7       7 loop7 0 0 0 0 0 0 0 0 0 0 0
+ 249       0 zram0 299 0 2392 1 339 0 2712 7 0 8 8
+ 249       1 zram1 299 0 2392 0 338 0 2704 5 0 5 5
+ 249       2 zram2 305 0 2440 0 338 0 2704 5 0 5 5
+ 249       3 zram3 293 0 2344 0 338 0 2704 6 0 6 6
+   9       1 md1 31 0 2120 100 4 0 16 84 0 171 184
+ 135     240 synoboot 121 2 2879 145 11 0 20 15 0 120 160
+ 135     241 synoboot1 65 2 619 55 2 0 2 2 0 44 57
+ 135     242 synoboot2 42 0 2100 82 9 0 18 13 0 68 95
+   9       3 md3 10175 0 302916 1117 35987 0 1201000 2337292 0 8297 2338408
+   9       2 md2 44503 0 3994040 3097125 268916 0 17479096 38476518 0 829741 41584433
+ 248       0 dm-0 14 0 672 5 14 0 56 6 0 7 11
+ 248       1 dm-1 10068 0 298748 1086 35973 0 1200944 2337301 0 8289 2338397
+ 248       2 dm-2 14 0 1120 154 14 0 56 412 0 396 566
+ 248       3 dm-3 44312 0 3988088 1086619 268902 0 17479040 38476400 0 828968 39589762
+ 248       4 dm-4 9985 0 294416 1080 35973 0 1200944 2337335 0 8309 2338427
+ 248       5 dm-5 44211 0 3983592 1085447 268902 0 17479040 38476651 0 828334 39571431
+   8      64 iscsi1 38 0 3186 520 11 3 144 0 0 520 520
+
+=== f /proc/stat
+cpu  133198 1585 85018 4019995 86730 0 4788 0 38427 0
+cpu0 33766 395 21565 1006759 20448 0 678 0 10308 0
+cpu1 33391 389 21323 1006973 21208 0 461 0 10084 0
+cpu2 33694 397 21141 1004561 23087 0 456 0 10118 0
+cpu3 32345 403 20987 1001701 21986 0 3191 0 7916 0
+intr 34051578 66 0 0 0 0 0 496 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 166 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 587 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10425 12742 349392 175796 10200 9676 8144 12971 12278 9747 199823 472 0 4164092 180 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ctxt 62255344
+btime 1796068062
+processes 92497
+procs_running 1
+procs_blocked 0
+softirq 38826832 18 18869048 632598 5089518 729177 0 2263 3673670 0 9830540
+
+=== f /proc/meminfo
+MemTotal:       12095616 kB
+MemFree:          204048 kB
+MemAvailable:    5423856 kB
+Buffers:           36112 kB
+Cached:          9659120 kB
+SwapCached:          456 kB
+Active:          1994424 kB
+Inactive:        4459888 kB
+Active(anon):     596320 kB
+Inactive(anon):   633736 kB
+Active(file):    1398104 kB
+Inactive(file):  3826152 kB
+Unevictable:     4641880 kB
+Mlocked:         4641880 kB
+SwapTotal:       9355180 kB
+SwapFree:        9350048 kB
+Dirty:              1936 kB
+Writeback:           476 kB
+AnonPages:       1400468 kB
+Mapped:          4999072 kB
+Shmem:           4372104 kB
+Slab:             443804 kB
+SReclaimable:     313428 kB
+SUnreclaim:       130376 kB
+KernelStack:       20688 kB
+PageTables:        46020 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    15402988 kB
+Committed_AS:   12061340 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:           0 kB
+VmallocChunk:          0 kB
+DirectMap4k:       16828 kB
+DirectMap2M:     1824768 kB
+DirectMap1G:    12582912 kB
+
+=== f /proc/loadavg
+0.15 0.26 0.30 1/1297 30001
+
+=== f /proc/uptime
+11094.17 41303.70
+
+=== f /proc/cpuinfo
+processor	: 0
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 122
+model name	: Intel(R) Celeron(R) J4125 CPU @ 2.00GHz
+stepping	: 8
+microcode	: 0x16
+cpu MHz		: 2001.000
+cache size	: 4096 KB
+physical id	: 0
+siblings	: 4
+core id		: 0
+cpu cores	: 4
+apicid		: 0
+initial apicid	: 0
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 24
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave rdrand lahf_lm 3dnowprefetch intel_pt ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust smep erms mpx rdseed smap clflushopt sha_ni xsaveopt xsavec xgetbv1 dtherm ida arat pln pts rdpid md_clear arch_capabilities
+bugs		: spectre_v1 spectre_v2 spec_store_bypass
+bogomips	: 3994.29
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 1
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 122
+model name	: Intel(R) Celeron(R) J4125 CPU @ 2.00GHz
+stepping	: 8
+microcode	: 0x16
+cpu MHz		: 2001.000
+cache size	: 4096 KB
+physical id	: 0
+siblings	: 4
+core id		: 1
+cpu cores	: 4
+apicid		: 2
+initial apicid	: 2
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 24
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave rdrand lahf_lm 3dnowprefetch intel_pt ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust smep erms mpx rdseed smap clflushopt sha_ni xsaveopt xsavec xgetbv1 dtherm ida arat pln pts rdpid md_clear arch_capabilities
+bugs		: spectre_v1 spectre_v2 spec_store_bypass
+bogomips	: 3994.29
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 2
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 122
+model name	: Intel(R) Celeron(R) J4125 CPU @ 2.00GHz
+stepping	: 8
+microcode	: 0x16
+cpu MHz		: 2001.000
+cache size	: 4096 KB
+physical id	: 0
+siblings	: 4
+core id		: 2
+cpu cores	: 4
+apicid		: 4
+initial apicid	: 4
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 24
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave rdrand lahf_lm 3dnowprefetch intel_pt ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust smep erms mpx rdseed smap clflushopt sha_ni xsaveopt xsavec xgetbv1 dtherm ida arat pln pts rdpid md_clear arch_capabilities
+bugs		: spectre_v1 spectre_v2 spec_store_bypass
+bogomips	: 3994.29
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 3
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 122
+model name	: Intel(R) Celeron(R) J4125 CPU @ 2.00GHz
+stepping	: 8
+microcode	: 0x16
+cpu MHz		: 2001.000
+cache size	: 4096 KB
+physical id	: 0
+siblings	: 4
+core id		: 3
+cpu cores	: 4
+apicid		: 6
+initial apicid	: 6
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 24
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave rdrand lahf_lm 3dnowprefetch intel_pt ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid fsgsbase tsc_adjust smep erms mpx rdseed smap clflushopt sha_ni xsaveopt xsavec xgetbv1 dtherm ida arat pln pts rdpid md_clear arch_capabilities
+bugs		: spectre_v1 spectre_v2 spec_store_bypass
+bogomips	: 3994.29
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+
+=== f /proc/swaps
+Filename				Type		Size	Used	Priority
+/dev/md1                                partition	2097084	0	-1
+/dev/zram0                              partition	1814524	1288	1
+/dev/zram1                              partition	1814524	1276	1
+/dev/zram2                              partition	1814524	1272	1
+/dev/zram3                              partition	1814524	1296	1
+
+=== f /proc/sys/kernel/osrelease
+4.4.302+
+
+=== f /proc/sys/kernel/syno_hw_version
+DS920+
+
+=== f /proc/sys/kernel/hostname
+nas
+=== f /proc/1/mountinfo
+17 0 9:0 / / rw,noatime - ext4 /dev/md0 rw,data=ordered
+44 36 7:0 / /tmp/SynologyAuthService rw,relatime - ext4 /dev/loop0 rw,data=ordered
+45 17 0:36 /@syno /volume2 rw,nodev,relatime - btrfs /dev/mapper/cachedev_0 rw,ssd,synoacl,space_cache=v2,auto_reclaim_space,metadata_ratio=50,block_group_cache_tree,syno_allocator,subvolid=256,subvol=/@syno
+46 17 0:41 /@syno /volume1 rw,nodev,relatime - btrfs /dev/mapper/cachedev_1 rw,ssd,synoacl,space_cache=v2,auto_reclaim_space,metadata_ratio=50,block_group_cache_tree,syno_allocator,subvolid=256,subvol=/@syno
+
+=== f /proc/1/net/dev
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+docker-ee38cf3c:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker-eb7e5139:       0       0    0    0    0     0          0         0      438       5    0    0    0     0       0          0
+docker-60623150:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+  sit0:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+    lo: 6761079   39793    0    0    0     0          0         0  6761079   39793    0    0    0     0       0          0
+docker-38c57124:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker3ebef59: 3137122858  491348    0    0    0     0          0         0 2704561785  807933    0    0    0     0       0          0
+ovs_eth0: 2777466425 1158591    0    0    0     0          0         0 3172335249  693889    0    0    0     0       0          0
+docker-15a88578:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker-8168cad7:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+dockera87d346:    7115      50    0    0    0     0          0         0    20912      50    0    0    0     0       0          0
+docker-8765ff3c:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker-f9be92e9:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+ovs_eth1:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker3cd5806: 9637238  145245    0    0    0     0          0         0  9986316  144982    0    0    0     0       0          0
+ovs-system:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+  eth1:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker-c91a4a4f:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+tap021132218b19: 37012663  191098    0    0    0     0          0         0 6164825289 4894113    0 1262    0     0       0          0
+docker8fbceae:    6647      44    0    0    0     0          0         0    20725      47    0    0    0     0       0          0
+docker-fcb6ab07:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker-93688c8b:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+docker0: 3137860240  636687    0    0    0     0          0         0 2714587230  952974    0    0    0     0       0          0
+docker915a8b2:       0       0    0    0    0     0          0         0      876      10    0    0    0     0       0          0
+  eth0: 9026357265 7412889    0    0    0     0          0    106085 3209340532 1188845    0    0    0     0       0          0
+
+=== l /sys/block/dm-0 ../devices/virtual/block/dm-0
+=== f /sys/block/dm-0/size
+24576
+
+=== f /sys/block/dm-0/queue/rotational
+1
+
+=== f /sys/block/dm-0/removable
+0
+
+=== d /sys/block/dm-0/slaves/md3
+=== f /sys/block/dm-0/dm/name
+vg2-syno_vg_reserved_area
+
+=== f /sys/block/dm-0/dm/uuid
+LVM-REDACTED1
+
+=== l /sys/block/dm-1 ../devices/virtual/block/dm-1
+=== f /sys/block/dm-1/size
+954204160
+
+=== f /sys/block/dm-1/queue/rotational
+1
+
+=== f /sys/block/dm-1/removable
+0
+
+=== d /sys/block/dm-1/holders/dm-4
+=== d /sys/block/dm-1/slaves/md3
+=== f /sys/block/dm-1/dm/name
+vg2-volume_2
+
+=== f /sys/block/dm-1/dm/uuid
+LVM-REDACTED2
+
+=== l /sys/block/dm-2 ../devices/virtual/block/dm-2
+=== f /sys/block/dm-2/size
+24576
+
+=== f /sys/block/dm-2/queue/rotational
+1
+
+=== f /sys/block/dm-2/removable
+0
+
+=== d /sys/block/dm-2/slaves/md2
+=== f /sys/block/dm-2/dm/name
+vg1-syno_vg_reserved_area
+
+=== f /sys/block/dm-2/dm/uuid
+LVM-REDACTED3
+
+=== l /sys/block/dm-3 ../devices/virtual/block/dm-3
+=== f /sys/block/dm-3/size
+23412604928
+
+=== f /sys/block/dm-3/queue/rotational
+1
+
+=== f /sys/block/dm-3/removable
+0
+
+=== d /sys/block/dm-3/holders/dm-5
+=== d /sys/block/dm-3/slaves/md2
+=== f /sys/block/dm-3/dm/name
+vg1-volume_1
+
+=== f /sys/block/dm-3/dm/uuid
+LVM-REDACTED4
+
+=== l /sys/block/dm-4 ../devices/virtual/block/dm-4
+=== f /sys/block/dm-4/size
+954204160
+
+=== f /sys/block/dm-4/queue/rotational
+1
+
+=== f /sys/block/dm-4/removable
+0
+
+=== d /sys/block/dm-4/slaves/dm-1
+=== f /sys/block/dm-4/dm/name
+cachedev_0
+
+=== f /sys/block/dm-4/dm/uuid
+
+
+=== l /sys/block/dm-5 ../devices/virtual/block/dm-5
+=== f /sys/block/dm-5/size
+23412604928
+
+=== f /sys/block/dm-5/queue/rotational
+1
+
+=== f /sys/block/dm-5/removable
+0
+
+=== d /sys/block/dm-5/slaves/dm-3
+=== f /sys/block/dm-5/dm/name
+cachedev_1
+
+=== f /sys/block/dm-5/dm/uuid
+
+
+=== l /sys/block/md0 ../devices/virtual/block/md0
+=== f /sys/block/md0/size
+4980352
+
+=== f /sys/block/md0/queue/rotational
+1
+
+=== f /sys/block/md0/removable
+0
+
+=== d /sys/block/md0/slaves/sata1p1
+=== d /sys/block/md0/slaves/sata2p1
+=== d /sys/block/md0/slaves/sata3p1
+=== d /sys/block/md0/slaves/sata4p1
+=== f /sys/block/md0/md/array_state
+clean
+
+=== f /sys/block/md0/md/level
+raid1
+
+=== f /sys/block/md0/md/sync_action
+idle
+
+=== f /sys/block/md0/md/sync_completed
+none
+
+=== f /sys/block/md0/md/sync_speed
+none
+
+=== f /sys/block/md0/md/degraded
+0
+
+=== f /sys/block/md0/md/mismatch_cnt
+0
+
+=== f /sys/block/md0/md/raid_disks
+4
+
+=== l /sys/block/md1 ../devices/virtual/block/md1
+=== f /sys/block/md1/size
+4194176
+
+=== f /sys/block/md1/queue/rotational
+1
+
+=== f /sys/block/md1/removable
+0
+
+=== d /sys/block/md1/slaves/sata1p2
+=== d /sys/block/md1/slaves/sata2p2
+=== d /sys/block/md1/slaves/sata3p2
+=== d /sys/block/md1/slaves/sata4p2
+=== f /sys/block/md1/md/array_state
+clean
+
+=== f /sys/block/md1/md/level
+raid1
+
+=== f /sys/block/md1/md/sync_action
+idle
+
+=== f /sys/block/md1/md/sync_completed
+none
+
+=== f /sys/block/md1/md/sync_speed
+none
+
+=== f /sys/block/md1/md/degraded
+0
+
+=== f /sys/block/md1/md/mismatch_cnt
+0
+
+=== f /sys/block/md1/md/raid_disks
+4
+
+=== l /sys/block/md2 ../devices/virtual/block/md2
+=== f /sys/block/md2/size
+23413124736
+
+=== f /sys/block/md2/queue/rotational
+1
+
+=== f /sys/block/md2/removable
+0
+
+=== d /sys/block/md2/holders/dm-2
+=== d /sys/block/md2/holders/dm-3
+=== d /sys/block/md2/slaves/sata1p5
+=== d /sys/block/md2/slaves/sata2p5
+=== d /sys/block/md2/slaves/sata3p5
+=== d /sys/block/md2/slaves/sata4p5
+=== f /sys/block/md2/md/array_state
+active
+
+=== f /sys/block/md2/md/level
+raid5
+
+=== f /sys/block/md2/md/sync_action
+idle
+
+=== f /sys/block/md2/md/sync_completed
+none
+
+=== f /sys/block/md2/md/sync_speed
+none
+
+=== f /sys/block/md2/md/degraded
+0
+
+=== f /sys/block/md2/md/mismatch_cnt
+0
+
+=== f /sys/block/md2/md/raid_disks
+4
+
+=== l /sys/block/md3 ../devices/virtual/block/md3
+=== f /sys/block/md3/size
+955319168
+
+=== f /sys/block/md3/queue/rotational
+1
+
+=== f /sys/block/md3/removable
+0
+
+=== d /sys/block/md3/holders/dm-0
+=== d /sys/block/md3/holders/dm-1
+=== d /sys/block/md3/slaves/nvme0n1p5
+=== d /sys/block/md3/slaves/nvme1n1p5
+=== f /sys/block/md3/md/array_state
+clean
+
+=== f /sys/block/md3/md/level
+raid1
+
+=== f /sys/block/md3/md/sync_action
+idle
+
+=== f /sys/block/md3/md/sync_completed
+none
+
+=== f /sys/block/md3/md/sync_speed
+none
+
+=== f /sys/block/md3/md/degraded
+0
+
+=== f /sys/block/md3/md/mismatch_cnt
+0
+
+=== f /sys/block/md3/md/raid_disks
+2
+
+=== l /sys/block/nvme0n1 ../devices/pci0000:00/0000:00:14.0/0000:05:00.0/nvme/nvme0/nvme0n1
+=== f /sys/block/nvme0n1/size
+976773168
+
+=== f /sys/block/nvme0n1/queue/rotational
+0
+
+=== f /sys/block/nvme0n1/removable
+0
+
+=== f /sys/block/nvme0n1/device/model
+KINGSTON SNVS500G                       
+
+=== f /sys/block/nvme0n1/device/firmware_rev
+S8H40104
+
+=== d /sys/block/nvme0n1/nvme0n1p1
+=== f /sys/block/nvme0n1/nvme0n1p1/partition
+1
+
+=== d /sys/block/nvme0n1/nvme0n1p2
+=== f /sys/block/nvme0n1/nvme0n1p2/partition
+2
+
+=== d /sys/block/nvme0n1/nvme0n1p3
+=== f /sys/block/nvme0n1/nvme0n1p3/partition
+3
+
+=== d /sys/block/nvme0n1/nvme0n1p5
+=== f /sys/block/nvme0n1/nvme0n1p5/partition
+5
+
+=== l /sys/block/nvme1n1 ../devices/pci0000:00/0000:00:14.1/0000:06:00.0/nvme/nvme1/nvme1n1
+=== f /sys/block/nvme1n1/size
+976773168
+
+=== f /sys/block/nvme1n1/queue/rotational
+0
+
+=== f /sys/block/nvme1n1/removable
+0
+
+=== f /sys/block/nvme1n1/device/model
+KINGSTON SNVS500G                       
+
+=== f /sys/block/nvme1n1/device/firmware_rev
+S8H40104
+
+=== d /sys/block/nvme1n1/nvme1n1p1
+=== f /sys/block/nvme1n1/nvme1n1p1/partition
+1
+
+=== d /sys/block/nvme1n1/nvme1n1p2
+=== f /sys/block/nvme1n1/nvme1n1p2/partition
+2
+
+=== d /sys/block/nvme1n1/nvme1n1p3
+=== f /sys/block/nvme1n1/nvme1n1p3/partition
+3
+
+=== d /sys/block/nvme1n1/nvme1n1p5
+=== f /sys/block/nvme1n1/nvme1n1p5/partition
+5
+
+=== l /sys/block/sata1 ../devices/pci0000:00/0000:00:12.0/ata1/host0/target0:0:0/0:0:0:0/block/sata1
+=== f /sys/block/sata1/size
+7814037168
+
+=== f /sys/block/sata1/queue/rotational
+1
+
+=== f /sys/block/sata1/removable
+0
+
+=== f /sys/block/sata1/device/model
+ST4000VN008-2DR166      
+
+=== f /sys/block/sata1/device/vendor
+ATA     
+
+=== d /sys/block/sata1/sata1p1
+=== f /sys/block/sata1/sata1p1/partition
+1
+
+=== d /sys/block/sata1/sata1p2
+=== f /sys/block/sata1/sata1p2/partition
+2
+
+=== d /sys/block/sata1/sata1p5
+=== f /sys/block/sata1/sata1p5/partition
+5
+
+=== l /sys/block/sata2 ../devices/pci0000:00/0000:00:12.0/ata2/host1/target1:0:0/1:0:0:0/block/sata2
+=== f /sys/block/sata2/size
+7814037168
+
+=== f /sys/block/sata2/queue/rotational
+1
+
+=== f /sys/block/sata2/removable
+0
+
+=== f /sys/block/sata2/device/model
+ST4000VN008-2DR166      
+
+=== f /sys/block/sata2/device/vendor
+ATA     
+
+=== d /sys/block/sata2/sata2p1
+=== f /sys/block/sata2/sata2p1/partition
+1
+
+=== d /sys/block/sata2/sata2p2
+=== f /sys/block/sata2/sata2p2/partition
+2
+
+=== d /sys/block/sata2/sata2p5
+=== f /sys/block/sata2/sata2p5/partition
+5
+
+=== l /sys/block/sata3 ../devices/pci0000:00/0000:00:13.0/0000:01:00.0/ata3/host2/target2:0:0/2:0:0:0/block/sata3
+=== f /sys/block/sata3/size
+7814037168
+
+=== f /sys/block/sata3/queue/rotational
+1
+
+=== f /sys/block/sata3/removable
+0
+
+=== f /sys/block/sata3/device/model
+ST4000VN008-2DR166      
+
+=== f /sys/block/sata3/device/vendor
+ATA     
+
+=== d /sys/block/sata3/sata3p1
+=== f /sys/block/sata3/sata3p1/partition
+1
+
+=== d /sys/block/sata3/sata3p2
+=== f /sys/block/sata3/sata3p2/partition
+2
+
+=== d /sys/block/sata3/sata3p5
+=== f /sys/block/sata3/sata3p5/partition
+5
+
+=== l /sys/block/sata4 ../devices/pci0000:00/0000:00:13.1/0000:02:00.0/ata5/host4/target4:0:0/4:0:0:0/block/sata4
+=== f /sys/block/sata4/size
+7814037168
+
+=== f /sys/block/sata4/queue/rotational
+1
+
+=== f /sys/block/sata4/removable
+1
+
+=== f /sys/block/sata4/device/model
+ST4000VN008-2DR166      
+
+=== f /sys/block/sata4/device/vendor
+ATA     
+
+=== d /sys/block/sata4/sata4p1
+=== f /sys/block/sata4/sata4p1/partition
+1
+
+=== d /sys/block/sata4/sata4p2
+=== f /sys/block/sata4/sata4p2/partition
+2
+
+=== d /sys/block/sata4/sata4p5
+=== f /sys/block/sata4/sata4p5/partition
+5
+
+=== d /sys/class/block/nvme0n1p1
+=== d /sys/class/block/nvme0n1p2
+=== d /sys/class/block/nvme0n1p3
+=== d /sys/class/block/nvme0n1p5
+=== d /sys/class/block/nvme0n1p5/holders/md3
+=== d /sys/class/block/nvme1n1p1
+=== d /sys/class/block/nvme1n1p2
+=== d /sys/class/block/nvme1n1p3
+=== d /sys/class/block/nvme1n1p5
+=== d /sys/class/block/nvme1n1p5/holders/md3
+=== d /sys/class/block/sata1p1
+=== d /sys/class/block/sata1p1/holders/md0
+=== d /sys/class/block/sata1p2
+=== d /sys/class/block/sata1p2/holders/md1
+=== d /sys/class/block/sata1p5
+=== d /sys/class/block/sata1p5/holders/md2
+=== d /sys/class/block/sata2p1
+=== d /sys/class/block/sata2p1/holders/md0
+=== d /sys/class/block/sata2p2
+=== d /sys/class/block/sata2p2/holders/md1
+=== d /sys/class/block/sata2p5
+=== d /sys/class/block/sata2p5/holders/md2
+=== d /sys/class/block/sata3p1
+=== d /sys/class/block/sata3p1/holders/md0
+=== d /sys/class/block/sata3p2
+=== d /sys/class/block/sata3p2/holders/md1
+=== d /sys/class/block/sata3p5
+=== d /sys/class/block/sata3p5/holders/md2
+=== d /sys/class/block/sata4p1
+=== d /sys/class/block/sata4p1/holders/md0
+=== d /sys/class/block/sata4p2
+=== d /sys/class/block/sata4p2/holders/md1
+=== d /sys/class/block/sata4p5
+=== d /sys/class/block/sata4p5/holders/md2
+=== f /sys/class/hwmon/hwmon0/name
+coretemp
+
+=== f /sys/class/hwmon/hwmon0/temp1_input
+39000
+
+=== f /sys/class/hwmon/hwmon0/temp2_input
+38000
+
+=== f /sys/class/hwmon/hwmon0/temp3_input
+39000
+
+=== f /sys/class/hwmon/hwmon0/temp4_input
+39000
+
+=== f /sys/class/hwmon/hwmon0/temp5_input
+39000
+
+=== f /sys/class/hwmon/hwmon0/temp1_label
+Physical id 0
+
+=== f /sys/class/hwmon/hwmon0/temp2_label
+Core 0
+
+=== f /sys/class/hwmon/hwmon0/temp3_label
+Core 1
+
+=== f /sys/class/hwmon/hwmon0/temp4_label
+Core 2
+
+=== f /sys/class/hwmon/hwmon0/temp5_label
+Core 3
+
+=== f /sys/class/hwmon/hwmon0/temp1_max
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp2_max
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp3_max
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp4_max
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp5_max
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp1_crit
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp2_crit
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp3_crit
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp4_crit
+105000
+
+=== f /sys/class/hwmon/hwmon0/temp5_crit
+105000
+
+=== f /sys/class/net/docker-15a88578/address
+02:00:00:00:00:01
+
+=== f /sys/class/net/docker-15a88578/operstate
+down
+
+=== f /sys/class/net/docker-15a88578/speed
+
+=== f /sys/class/net/docker-15a88578/mtu
+1500
+
+=== f /sys/class/net/docker-15a88578/duplex
+
+=== f /sys/class/net/docker-15a88578/carrier
+0
+
+=== d /sys/class/net/docker-15a88578/bridge
+=== f /sys/class/net/docker-38c57124/address
+02:00:00:00:00:02
+
+=== f /sys/class/net/docker-38c57124/operstate
+down
+
+=== f /sys/class/net/docker-38c57124/speed
+
+=== f /sys/class/net/docker-38c57124/mtu
+1500
+
+=== f /sys/class/net/docker-38c57124/duplex
+
+=== f /sys/class/net/docker-38c57124/carrier
+0
+
+=== d /sys/class/net/docker-38c57124/bridge
+=== f /sys/class/net/docker-60623150/address
+02:00:00:00:00:03
+
+=== f /sys/class/net/docker-60623150/operstate
+down
+
+=== f /sys/class/net/docker-60623150/speed
+
+=== f /sys/class/net/docker-60623150/mtu
+1500
+
+=== f /sys/class/net/docker-60623150/duplex
+
+=== f /sys/class/net/docker-60623150/carrier
+0
+
+=== d /sys/class/net/docker-60623150/bridge
+=== f /sys/class/net/docker-8168cad7/address
+02:00:00:00:00:04
+
+=== f /sys/class/net/docker-8168cad7/operstate
+down
+
+=== f /sys/class/net/docker-8168cad7/speed
+
+=== f /sys/class/net/docker-8168cad7/mtu
+1500
+
+=== f /sys/class/net/docker-8168cad7/duplex
+
+=== f /sys/class/net/docker-8168cad7/carrier
+0
+
+=== d /sys/class/net/docker-8168cad7/bridge
+=== f /sys/class/net/docker-8765ff3c/address
+02:00:00:00:00:05
+
+=== f /sys/class/net/docker-8765ff3c/operstate
+down
+
+=== f /sys/class/net/docker-8765ff3c/speed
+
+=== f /sys/class/net/docker-8765ff3c/mtu
+1500
+
+=== f /sys/class/net/docker-8765ff3c/duplex
+
+=== f /sys/class/net/docker-8765ff3c/carrier
+0
+
+=== d /sys/class/net/docker-8765ff3c/bridge
+=== f /sys/class/net/docker-93688c8b/address
+02:00:00:00:00:06
+
+=== f /sys/class/net/docker-93688c8b/operstate
+down
+
+=== f /sys/class/net/docker-93688c8b/speed
+
+=== f /sys/class/net/docker-93688c8b/mtu
+1500
+
+=== f /sys/class/net/docker-93688c8b/duplex
+
+=== f /sys/class/net/docker-93688c8b/carrier
+0
+
+=== d /sys/class/net/docker-93688c8b/bridge
+=== f /sys/class/net/docker-c91a4a4f/address
+02:00:00:00:00:07
+
+=== f /sys/class/net/docker-c91a4a4f/operstate
+down
+
+=== f /sys/class/net/docker-c91a4a4f/speed
+
+=== f /sys/class/net/docker-c91a4a4f/mtu
+1500
+
+=== f /sys/class/net/docker-c91a4a4f/duplex
+
+=== f /sys/class/net/docker-c91a4a4f/carrier
+0
+
+=== d /sys/class/net/docker-c91a4a4f/bridge
+=== f /sys/class/net/docker-eb7e5139/address
+02:00:00:00:00:08
+
+=== f /sys/class/net/docker-eb7e5139/operstate
+up
+
+=== f /sys/class/net/docker-eb7e5139/speed
+
+=== f /sys/class/net/docker-eb7e5139/mtu
+1500
+
+=== f /sys/class/net/docker-eb7e5139/duplex
+
+=== f /sys/class/net/docker-eb7e5139/carrier
+1
+
+=== d /sys/class/net/docker-eb7e5139/bridge
+=== f /sys/class/net/docker-ee38cf3c/address
+02:00:00:00:00:09
+
+=== f /sys/class/net/docker-ee38cf3c/operstate
+down
+
+=== f /sys/class/net/docker-ee38cf3c/speed
+
+=== f /sys/class/net/docker-ee38cf3c/mtu
+1500
+
+=== f /sys/class/net/docker-ee38cf3c/duplex
+
+=== f /sys/class/net/docker-ee38cf3c/carrier
+0
+
+=== d /sys/class/net/docker-ee38cf3c/bridge
+=== f /sys/class/net/docker-f9be92e9/address
+02:00:00:00:00:0a
+
+=== f /sys/class/net/docker-f9be92e9/operstate
+down
+
+=== f /sys/class/net/docker-f9be92e9/speed
+
+=== f /sys/class/net/docker-f9be92e9/mtu
+1500
+
+=== f /sys/class/net/docker-f9be92e9/duplex
+
+=== f /sys/class/net/docker-f9be92e9/carrier
+0
+
+=== d /sys/class/net/docker-f9be92e9/bridge
+=== f /sys/class/net/docker-fcb6ab07/address
+02:00:00:00:00:0b
+
+=== f /sys/class/net/docker-fcb6ab07/operstate
+down
+
+=== f /sys/class/net/docker-fcb6ab07/speed
+
+=== f /sys/class/net/docker-fcb6ab07/mtu
+1500
+
+=== f /sys/class/net/docker-fcb6ab07/duplex
+
+=== f /sys/class/net/docker-fcb6ab07/carrier
+0
+
+=== d /sys/class/net/docker-fcb6ab07/bridge
+=== f /sys/class/net/docker0/address
+02:00:00:00:00:0c
+
+=== f /sys/class/net/docker0/operstate
+up
+
+=== f /sys/class/net/docker0/speed
+
+=== f /sys/class/net/docker0/mtu
+1500
+
+=== f /sys/class/net/docker0/duplex
+
+=== f /sys/class/net/docker0/carrier
+1
+
+=== d /sys/class/net/docker0/bridge
+=== f /sys/class/net/docker3cd5806/address
+02:00:00:00:00:0d
+
+=== f /sys/class/net/docker3cd5806/operstate
+up
+
+=== f /sys/class/net/docker3cd5806/speed
+10000
+
+=== f /sys/class/net/docker3cd5806/mtu
+1500
+
+=== f /sys/class/net/docker3cd5806/duplex
+full
+
+=== f /sys/class/net/docker3cd5806/carrier
+1
+
+=== f /sys/class/net/docker3ebef59/address
+02:00:00:00:00:0e
+
+=== f /sys/class/net/docker3ebef59/operstate
+up
+
+=== f /sys/class/net/docker3ebef59/speed
+10000
+
+=== f /sys/class/net/docker3ebef59/mtu
+1500
+
+=== f /sys/class/net/docker3ebef59/duplex
+full
+
+=== f /sys/class/net/docker3ebef59/carrier
+1
+
+=== f /sys/class/net/docker8fbceae/address
+02:00:00:00:00:0f
+
+=== f /sys/class/net/docker8fbceae/operstate
+up
+
+=== f /sys/class/net/docker8fbceae/speed
+10000
+
+=== f /sys/class/net/docker8fbceae/mtu
+1500
+
+=== f /sys/class/net/docker8fbceae/duplex
+full
+
+=== f /sys/class/net/docker8fbceae/carrier
+1
+
+=== f /sys/class/net/docker915a8b2/address
+02:00:00:00:00:10
+
+=== f /sys/class/net/docker915a8b2/operstate
+up
+
+=== f /sys/class/net/docker915a8b2/speed
+10000
+
+=== f /sys/class/net/docker915a8b2/mtu
+1500
+
+=== f /sys/class/net/docker915a8b2/duplex
+full
+
+=== f /sys/class/net/docker915a8b2/carrier
+1
+
+=== f /sys/class/net/dockera87d346/address
+02:00:00:00:00:11
+
+=== f /sys/class/net/dockera87d346/operstate
+up
+
+=== f /sys/class/net/dockera87d346/speed
+10000
+
+=== f /sys/class/net/dockera87d346/mtu
+1500
+
+=== f /sys/class/net/dockera87d346/duplex
+full
+
+=== f /sys/class/net/dockera87d346/carrier
+1
+
+=== f /sys/class/net/eth0/address
+02:00:00:00:00:12
+
+=== f /sys/class/net/eth0/operstate
+up
+
+=== f /sys/class/net/eth0/speed
+1000
+
+=== f /sys/class/net/eth0/mtu
+1500
+
+=== f /sys/class/net/eth0/duplex
+full
+
+=== f /sys/class/net/eth0/carrier
+1
+
+=== d /sys/class/net/eth0/device
+=== f /sys/class/net/eth1/address
+02:00:00:00:00:13
+
+=== f /sys/class/net/eth1/operstate
+down
+
+=== f /sys/class/net/eth1/speed
+65535
+
+=== f /sys/class/net/eth1/mtu
+1500
+
+=== f /sys/class/net/eth1/duplex
+unknown
+
+=== f /sys/class/net/eth1/carrier
+0
+
+=== d /sys/class/net/eth1/device
+=== f /sys/class/net/lo/address
+00:00:00:00:00:00
+
+=== f /sys/class/net/lo/operstate
+unknown
+
+=== f /sys/class/net/lo/speed
+
+=== f /sys/class/net/lo/mtu
+65536
+
+=== f /sys/class/net/lo/duplex
+
+=== f /sys/class/net/lo/carrier
+1
+
+=== f /sys/class/net/ovs-system/address
+02:00:00:00:00:14
+
+=== f /sys/class/net/ovs-system/operstate
+down
+
+=== f /sys/class/net/ovs-system/speed
+
+=== f /sys/class/net/ovs-system/mtu
+1500
+
+=== f /sys/class/net/ovs-system/duplex
+
+=== f /sys/class/net/ovs-system/carrier
+
+=== f /sys/class/net/ovs_eth0/address
+02:00:00:00:00:12
+
+=== f /sys/class/net/ovs_eth0/operstate
+up
+
+=== f /sys/class/net/ovs_eth0/speed
+
+=== f /sys/class/net/ovs_eth0/mtu
+1500
+
+=== f /sys/class/net/ovs_eth0/duplex
+
+=== f /sys/class/net/ovs_eth0/carrier
+1
+
+=== f /sys/class/net/ovs_eth1/address
+02:00:00:00:00:13
+
+=== f /sys/class/net/ovs_eth1/operstate
+down
+
+=== f /sys/class/net/ovs_eth1/speed
+
+=== f /sys/class/net/ovs_eth1/mtu
+1500
+
+=== f /sys/class/net/ovs_eth1/duplex
+
+=== f /sys/class/net/ovs_eth1/carrier
+0
+
+=== f /sys/class/net/sit0/address
+00:00:00:00
+
+=== f /sys/class/net/sit0/operstate
+down
+
+=== f /sys/class/net/sit0/speed
+
+=== f /sys/class/net/sit0/mtu
+1480
+
+=== f /sys/class/net/sit0/duplex
+
+=== f /sys/class/net/sit0/carrier
+
+=== f /sys/class/net/tap021132218b19/address
+02:00:00:00:00:15
+
+=== f /sys/class/net/tap021132218b19/operstate
+up
+
+=== f /sys/class/net/tap021132218b19/speed
+10
+
+=== f /sys/class/net/tap021132218b19/mtu
+9000
+
+=== f /sys/class/net/tap021132218b19/duplex
+full
+
+=== f /sys/class/net/tap021132218b19/carrier
+1
+
+=== f /sys/class/dmi/id/sys_vendor
+Synology
+
+=== f /sys/class/dmi/id/board_vendor
+Synology
+
+=== f /sys/class/dmi/id/product_name
+DS920+
+
+=== f /sys/class/dmi/id/board_name
+DS920+
+
+=== f /etc.defaults/VERSION
+majorversion="7"
+minorversion="4"
+major="7"
+minor="4"
+micro="1"
+buildphase="GM"
+buildnumber="90080"
+smallfixnumber="2"
+nano="2"
+base="90080"
+productversion="7.4.1"
+os_name="DSM"
+builddate="2026/11/20"
+buildtime="10:21:17"
+
+=== f /etc/synoinfo.conf
+company_title="Synology"
+unique="synology_geminilake_920+"
+upnpmodelname="DS920+"
+

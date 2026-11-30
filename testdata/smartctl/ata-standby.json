@@ -1,0 +1,37 @@
+{
+ "json_format_version": [
+  1,
+  0
+ ],
+ "smartctl": {
+  "version": [
+   7,
+   5
+  ],
+  "argv": [
+   "smartctl",
+   "-j",
+   "-a",
+   "-n",
+   "standby",
+   "/dev/sata2"
+  ],
+  "messages": [
+   {
+    "string": "Device is in STANDBY mode, exit(2)",
+    "severity": "information"
+   }
+  ],
+  "exit_status": 2
+ },
+ "device": {
+  "name": "/dev/sata2",
+  "info_name": "/dev/sata2 [SAT]",
+  "type": "sat",
+  "protocol": "ATA"
+ },
+ "power_mode": {
+  "ata_value": 0,
+  "name": "STANDBY"
+ }
+}

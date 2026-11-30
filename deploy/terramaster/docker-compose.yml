@@ -1,0 +1,34 @@
+# nas-agent on TerraMaster TOS 6/7 (Docker Manager > Compose, or `docker compose up -d` over SSH).
+# Put this file and a .env (see ../example.env) in /Volume1/docker/nas-agent.
+#
+# Least privilege: the disks are passed one by one and the container gets only CAP_SYS_RAWIO (SATA SMART). TOS
+# names disks sda, sdb, ... (`ls /sys/block` over SSH; sdza is the internal system SSD). Add CAP_SYS_ADMIN and the
+# /dev/nvmeXn1 devices if you have M.2 drives. A device listed here that doesn't exist stops the container from starting.
+# If SMART still reads nothing, replace devices and cap_add with `privileged: true`.
+services:
+  nas-agent:
+    image: ghcr.io/f3nn3x/nas-agent:latest
+    container_name: nas-agent
+    restart: unless-stopped
+    network_mode: host # the host's interfaces and addresses; the API listens on port 8043
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    env_file: .env
+    environment:
+      PORT: "8043"
+    cap_add:
+      - SYS_RAWIO
+    devices:
+      - /dev/sda
+      - /dev/sdb
+      - /dev/sdc
+      - /dev/sdd
+      - /dev/sdza
+    volumes:
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - /etc/issue:/host/etc/issue:ro # TOS version
+      - /Volume1:/host/Volume1:ro # one line per volume, for free space
+      # - /Volume2:/host/Volume2:ro

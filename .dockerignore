@@ -1,0 +1,6 @@
+.git
+.github
+testdata
+deploy
+scripts
+*.md

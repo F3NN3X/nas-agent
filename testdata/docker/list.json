@@ -1,0 +1,9 @@
+[
+ {"Id":"3f1c0a9b8e7d6c5b4a39281706f5e4d3c2b1a09f8e7d6c5b4a3928170f6e5d4c","Names":["/media-server"],"Image":"lscr.io/linuxserver/jellyfin:10.10.3","ImageID":"sha256:aa","Command":"/init","Created":1764460800,
+  "Ports":[{"IP":"0.0.0.0","PrivatePort":8096,"PublicPort":8096,"Type":"tcp"},{"IP":"::","PrivatePort":8096,"PublicPort":8096,"Type":"tcp"},{"PrivatePort":8920,"Type":"tcp"}],
+  "Labels":{"org.opencontainers.image.version":"10.10.3-ls1"},"State":"running","Status":"Up 2 days (healthy)","HostConfig":{"NetworkMode":"bridge"},
+  "NetworkSettings":{"Networks":{"bridge":{"NetworkID":"n1","IPAddress":"172.17.0.2","MacAddress":"02:42:ac:11:00:02"}}},
+  "Mounts":[{"Type":"bind","Source":"/volume1/docker/media/config","Destination":"/config","Mode":"","RW":true},{"Type":"bind","Source":"/volume1/media","Destination":"/media","Mode":"ro","RW":false}]},
+ {"Id":"9e8d7c6b5a4938271605f4e3d2c1b0a99e8d7c6b5a4938271605f4e3d2c1b0a9","Names":["/backup-job"],"Image":"alpine:3.22","Created":1764374400,"Ports":[],"Labels":{},
+  "State":"exited","Status":"Exited (0) 5 hours ago","HostConfig":{"NetworkMode":"host"},"NetworkSettings":{"Networks":{"host":{"NetworkID":"n2","IPAddress":""}}},"Mounts":[]}
+]

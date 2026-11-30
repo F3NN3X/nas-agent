@@ -1,0 +1,1383 @@
+=== f /proc/mdstat
+Personalities : [raid1] [raid6] [raid5] [raid4] 
+md0 : active raid5 sdd4[0] sdc4[3] sda4[2] sdb4[1]
+      58562472960 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      
+md8 : active raid1 sdza3[0]
+      1997824 blocks super 1.2 [1/1] [U]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md9 : active raid1 sdza2[0]
+      7995392 blocks super 1.2 [1/1] [U]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+
+=== f /proc/diskstats
+ 259       0 sdza 45097 11899 2353777 7546 49637 467926 5279085 103972 0 22431 125515 0 0 0 0 18906 13996
+ 259       1 sdza1 332 0 21940 65 0 0 0 0 0 53 65 0 0 0 0 0 0
+ 259       2 sdza2 23555 5714 2078180 5342 25480 8034 1440533 55735 0 14464 61078 0 0 0 0 0 0
+ 259       3 sdza3 20729 6185 224075 2104 24157 459892 3838552 48236 0 15197 50341 0 0 0 0 0 0
+ 259       4 sdza4 394 0 26086 27 0 0 0 0 0 23 27 0 0 0 0 0 0
+   8      16 sdb 6162595 74907719 1091336046 356548826 10970927 147835006 1259988290 68004137 0 42819205 454286392 0 0 0 0 2193242 29733428
+   8      17 sdb1 234 0 17698 189 0 0 0 0 0 163 189 0 0 0 0 0 0
+   8      18 sdb2 240 0 17732 336 0 0 0 0 0 294 336 0 0 0 0 0 0
+   8      19 sdb3 234 0 17698 411 0 0 0 0 0 387 411 0 0 0 0 0 0
+   8      20 sdb4 6161645 74907719 1091272742 356547458 10970927 147835006 1259988290 68004137 0 46883651 424551596 0 0 0 0 0 0
+   8       0 sda 6227042 74627372 1086753880 367402331 11536201 148104593 1266667178 73800068 0 51261144 480055085 0 0 0 0 2811648 38852685
+   8       1 sda1 234 0 17698 253 0 0 0 0 0 216 253 0 0 0 0 0 0
+   8       2 sda2 240 0 17732 320 0 0 0 0 0 288 320 0 0 0 0 0 0
+   8       3 sda3 234 0 17698 390 0 0 0 0 0 375 390 0 0 0 0 0 0
+   8       4 sda4 6226092 74627372 1086690576 367401096 11536201 148104593 1266667178 73800068 0 55539439 441201165 0 0 0 0 0 0
+   8      32 sdc 6179118 74715229 1088416862 381295489 11542826 147951669 1265496786 76170816 0 52317950 496922405 0 0 0 0 2811648 39456099
+   8      33 sdc1 234 0 17698 97 0 0 0 0 0 81 97 0 0 0 0 0 0
+   8      34 sdc2 240 0 17732 135 0 0 0 0 0 117 135 0 0 0 0 0 0
+   8      35 sdc3 234 0 17698 264 0 0 0 0 0 166 264 0 0 0 0 0 0
+   8      36 sdc4 6178168 74715229 1088353558 381294793 11542826 147951669 1265496786 76170816 0 56779730 457465610 0 0 0 0 0 0
+   8      48 sdd 6250234 74345323 1084243030 370363909 11059615 148488219 1265923498 68427410 0 43063082 468699759 0 0 0 0 2193242 29908439
+   8      49 sdd1 234 0 17698 215 0 0 0 0 0 174 215 0 0 0 0 0 0
+   8      50 sdd2 240 0 17732 301 0 0 0 0 0 269 301 0 0 0 0 0 0
+   8      51 sdd3 234 0 17698 361 0 0 0 0 0 329 361 0 0 0 0 0 0
+   8      52 sdd4 6249284 74345323 1084179726 370362772 11059615 148488219 1265923498 68427410 0 47125284 438790183 0 0 0 0 0 0
+   9       9 md9 29124 0 2076434 7638 19442 0 1429672 102946 0 8240471 110584 0 0 0 0 0 0
+   9       8 md8 26823 0 222544 2784 479215 0 3833720 1196474 0 16334 1199258 0 0 0 0 0 0
+   9       0 md0 3644499 0 1792362152 34243942 27774320 0 2994904432 1343234130 0 65164951 1377478072 0 0 0 0 0 0
+ 253       0 dm-0 1495557 0 1792172512 16749042 28392726 0 2994904432 1373134948 0 73048348 1389883990 0 0 0 0 0 0
+
+=== f /proc/stat
+cpu  32110829 547175 6937891 1038187599 7775665 0 223150 0 0 0
+cpu0 3893076 67783 830684 129814571 1049762 0 12299 0 0 0
+cpu1 3740134 66978 888269 129591721 1106997 0 133106 0 0 0
+cpu2 3861458 66680 934903 129492474 1158329 0 39605 0 0 0
+cpu3 4067479 67826 851042 129659716 1185503 0 11453 0 0 0
+cpu4 4127444 70262 824725 130008362 797050 0 6871 0 0 0
+cpu5 4013928 69005 874757 129975876 837485 0 6807 0 0 0
+cpu6 4101402 69044 897797 129832488 844302 0 6643 0 0 0
+cpu7 4305906 69593 835711 129812387 796234 0 6363 0 0 0
+intr 4670298730 0 0 0 0 134021076 0 0 0 0 0 0 0 0 0 0 0 13 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2297 0 0 39693616 34790358 410443 12486 11478 13228 11215 11737 13899 14520 14124 49 496 0 0 0 0 0 0 0 78180025 0 206826 271 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ctxt 10935115423
+btime 1794712493
+processes 8617014
+procs_running 2
+procs_blocked 0
+softirq 1859115833 644 203124396 2164817 260662489 72871186 0 26645127 780296076 38829 513312269
+
+=== f /proc/meminfo
+MemTotal:       32608888 kB
+MemFree:          966776 kB
+MemAvailable:   25729944 kB
+Buffers:           28696 kB
+Cached:         24821880 kB
+SwapCached:        68096 kB
+Active:          4251156 kB
+Inactive:       23190100 kB
+Active(anon):    2208844 kB
+Inactive(anon):   524796 kB
+Active(file):    2042312 kB
+Inactive(file): 22665304 kB
+Unevictable:       37192 kB
+Mlocked:           26664 kB
+SwapTotal:       1997820 kB
+SwapFree:          73212 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:               404 kB
+Writeback:             0 kB
+AnonPages:       2606684 kB
+Mapped:           527144 kB
+Shmem:            123872 kB
+KReclaimable:     524540 kB
+Slab:            2772988 kB
+SReclaimable:     524540 kB
+SUnreclaim:      2248448 kB
+KernelStack:       20800 kB
+PageTables:        49380 kB
+SecPageTables:      5636 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    18302264 kB
+Committed_AS:   15320344 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       71916 kB
+VmallocChunk:          0 kB
+Percpu:             6880 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:         0 kB
+ShmemHugePages:     8192 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      278796 kB
+DirectMap2M:    10989568 kB
+DirectMap1G:    22020096 kB
+
+=== f /proc/loadavg
+0.09 0.16 0.18 4/1292 231017
+
+=== f /proc/uptime
+1366663.08 10381876.00
+
+=== f /proc/cpuinfo
+processor	: 0
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3102.190
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 0
+cpu cores	: 8
+apicid		: 0
+initial apicid	: 0
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 1
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3148.806
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 1
+cpu cores	: 8
+apicid		: 2
+initial apicid	: 2
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 2
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3152.222
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 2
+cpu cores	: 8
+apicid		: 4
+initial apicid	: 4
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 3
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3511.789
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 3
+cpu cores	: 8
+apicid		: 6
+initial apicid	: 6
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 4
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3075.524
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 4
+cpu cores	: 8
+apicid		: 8
+initial apicid	: 8
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 5
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3151.638
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 5
+cpu cores	: 8
+apicid		: 10
+initial apicid	: 10
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 6
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3138.000
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 6
+cpu cores	: 8
+apicid		: 12
+initial apicid	: 12
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+processor	: 7
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 190
+model name	: Intel(R) Core(TM) i3-N305
+stepping	: 0
+microcode	: 0xe
+cpu MHz		: 3138.184
+cache size	: 6144 KB
+physical id	: 0
+siblings	: 8
+core id		: 7
+cpu cores	: 8
+apicid		: 14
+initial apicid	: 14
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 32
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities
+vmx flags	: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple shadow_vmcs ept_violation_ve ept_mode_based_exec tsc_scaling usr_wait_pause
+bugs		: spectre_v1 spectre_v2 spec_store_bypass swapgs rfds bhi vmscape
+bogomips	: 3609.60
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 39 bits physical, 48 bits virtual
+power management:
+
+
+=== f /proc/swaps
+Filename				Type		Size		Used		Priority
+/dev/md8                                partition	1997820		1924608		-2
+
+=== f /proc/sys/kernel/osrelease
+6.12.63+
+
+=== f /proc/sys/kernel/hostname
+nas
+=== f /proc/1/mountinfo
+25 1 9:9 / / rw,noatime,nodiratime shared:1 - ext4 /dev/md9 rw,data=ordered
+506 25 0:47 /@ /Volume1 rw,noatime shared:260 - btrfs /dev/mapper/vg0-lv0 rw,tmacl,space_cache=v2,subvolid=256,subvol=/@
+490 25 0:47 /@/homes /home rw,noatime shared:260 - btrfs /dev/mapper/vg0-lv0 rw,tmacl,space_cache=v2,subvolid=258,subvol=/@/homes
+
+=== f /proc/1/net/dev
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo: 1523112380 10432800    0    0    0     0          0         0 1523112380 10432800    0    0    0     0       0          0
+  eth0: 228281086681 182671728    0   49    0     0          0  11260755 189387447121 166199316    0    0    0     0       0          0
+  eth1:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+tailscale0: 25536094  198123    0    0    0     0          0         0 16291086  203594    0    0    0     0       0          0
+br-eb5f93be26b8: 71859191  490824    0    0    0     0          0         0 764506034 1047635    0   18    0     0       0          0
+br-032fead8c96e:    9096      76    0    0    0     0          0         0 44133485  616484    0    9    0     0       0          0
+br-236f3a160d4f:     196       7    0    0    0     0          0         0 44097377  616424    0   11    0     0       0          0
+br-2e277a0508d1:  119304    1144    0    0    0     0          0         0 45314481  617542    0   13    0     0       0          0
+br-9ab07451f4ad: 4041153   61183    0    0    0     0          0         0 47413721  651098    0   27    0     0       0          0
+br-c9c2606a5247:    5792      61    0    0    0     0          0        28 44100141  616450    0   15    0     0       0          0
+br-ce849b5e2812: 2051514442 33495095    0    0    0     0          0      8224 215311774682 46657621    0   11    0     0       0          0
+br-21f1677db0ac:       0       0    0    0    0     0          0         0        0       0    0 616397    0     0       0          0
+docker0:       0       0    0    0    0     0          0         0        0       0    0 616430    0     0       0          0
+br-67d56359a045: 411314354 5613453    0    0    0     0          0         0 432882386 6244314    0    9    0     0       0          0
+vethaf3b155:   10160      76    0    0    0     0          0         0 44170522  616879    0    0    0     0       0          0
+veth2c8e0a7: 49192971   43982    0    0    0     0          0         0 49201754  678772    0    0    0     0       0          0
+veth37284ed: 205422351  490305    0    0    0     0          0         0 2053455689 2263200    0    0    0     0       0          0
+veth8a1fa68: 491535355 5627663    0    0    0     0          0         0 434839689 6258916    0    0    0     0       0          0
+vethcd93b36:  135320    1144    0    0    0     0          0         0 45351356  617939    0    0    0     0       0          0
+veth8b13154:    6646      61    0    0    0     0          0         0 44137016  616847    0    0    0     0       0          0
+veth4259c01: 78730727  490824    0    0    0     0          0         0 764542839 1048031    0    0    0     0       0          0
+veth661c8b6: 2330869152 33015541    0    0    0     0          0         0 213319632294 45030571    0    0    0     0       0          0
+vethffbf2bd:    5422      59    0    0    0     0          0         0 33439581  467039    0    0    0     0       0          0
+vethb2a18a2: 5067200   61951    0    0    0     0          0         0 53069657   98066    0    0    0     0       0          0
+veth33fc727: 1920126   14205    0    0    0     0          0         0  5509650   68301    0    0    0     0       0          0
+
+=== l /sys/block/dm-0 ../devices/virtual/block/dm-0
+=== f /sys/block/dm-0/size
+117124939776
+
+=== f /sys/block/dm-0/queue/rotational
+1
+
+=== f /sys/block/dm-0/removable
+0
+
+=== d /sys/block/dm-0/slaves/md0
+=== f /sys/block/dm-0/dm/name
+vg0-lv0
+
+=== f /sys/block/dm-0/dm/uuid
+LVM-REDACTED1
+
+=== l /sys/block/md0 ../devices/virtual/block/md0
+=== f /sys/block/md0/size
+117124945920
+
+=== f /sys/block/md0/queue/rotational
+1
+
+=== f /sys/block/md0/removable
+0
+
+=== d /sys/block/md0/holders/dm-0
+=== d /sys/block/md0/slaves/sda4
+=== d /sys/block/md0/slaves/sdb4
+=== d /sys/block/md0/slaves/sdc4
+=== d /sys/block/md0/slaves/sdd4
+=== f /sys/block/md0/md/array_state
+clean
+
+=== f /sys/block/md0/md/level
+raid5
+
+=== f /sys/block/md0/md/sync_action
+idle
+
+=== f /sys/block/md0/md/sync_completed
+none
+
+=== f /sys/block/md0/md/sync_speed
+none
+
+=== f /sys/block/md0/md/degraded
+0
+
+=== f /sys/block/md0/md/mismatch_cnt
+0
+
+=== f /sys/block/md0/md/raid_disks
+4
+
+=== l /sys/block/md8 ../devices/virtual/block/md8
+=== f /sys/block/md8/size
+3995648
+
+=== f /sys/block/md8/queue/rotational
+0
+
+=== f /sys/block/md8/removable
+0
+
+=== d /sys/block/md8/slaves/sdza3
+=== f /sys/block/md8/md/array_state
+clean
+
+=== f /sys/block/md8/md/level
+raid1
+
+=== f /sys/block/md8/md/sync_action
+idle
+
+=== f /sys/block/md8/md/sync_completed
+none
+
+=== f /sys/block/md8/md/sync_speed
+none
+
+=== f /sys/block/md8/md/degraded
+0
+
+=== f /sys/block/md8/md/mismatch_cnt
+0
+
+=== f /sys/block/md8/md/raid_disks
+1
+
+=== l /sys/block/md9 ../devices/virtual/block/md9
+=== f /sys/block/md9/size
+15990784
+
+=== f /sys/block/md9/queue/rotational
+0
+
+=== f /sys/block/md9/removable
+0
+
+=== d /sys/block/md9/slaves/sdza2
+=== f /sys/block/md9/md/array_state
+clean
+
+=== f /sys/block/md9/md/level
+raid1
+
+=== f /sys/block/md9/md/sync_action
+idle
+
+=== f /sys/block/md9/md/sync_completed
+none
+
+=== f /sys/block/md9/md/sync_speed
+none
+
+=== f /sys/block/md9/md/degraded
+0
+
+=== f /sys/block/md9/md/mismatch_cnt
+0
+
+=== f /sys/block/md9/md/raid_disks
+1
+
+=== l /sys/block/sda ../devices/pci0000:00/0000:00:17.0/ata2/host1/target1:0:0/1:0:0:0/block/sda
+=== f /sys/block/sda/size
+39063650304
+
+=== f /sys/block/sda/queue/rotational
+1
+
+=== f /sys/block/sda/removable
+0
+
+=== f /sys/block/sda/device/model
+ST20000NT001-3MB
+
+=== f /sys/block/sda/device/vendor
+ATA     
+
+=== d /sys/block/sda/sda1
+=== f /sys/block/sda/sda1/partition
+1
+
+=== d /sys/block/sda/sda2
+=== f /sys/block/sda/sda2/partition
+2
+
+=== d /sys/block/sda/sda3
+=== f /sys/block/sda/sda3/partition
+3
+
+=== d /sys/block/sda/sda4
+=== f /sys/block/sda/sda4/partition
+4
+
+=== l /sys/block/sdb ../devices/pci0000:00/0000:00:1c.6/0000:03:00.0/ata3/host2/target2:0:0/2:0:0:0/block/sdb
+=== f /sys/block/sdb/size
+39063650304
+
+=== f /sys/block/sdb/queue/rotational
+1
+
+=== f /sys/block/sdb/removable
+0
+
+=== f /sys/block/sdb/device/model
+ST20000NT001-3MB
+
+=== f /sys/block/sdb/device/vendor
+ATA     
+
+=== d /sys/block/sdb/sdb1
+=== f /sys/block/sdb/sdb1/partition
+1
+
+=== d /sys/block/sdb/sdb2
+=== f /sys/block/sdb/sdb2/partition
+2
+
+=== d /sys/block/sdb/sdb3
+=== f /sys/block/sdb/sdb3/partition
+3
+
+=== d /sys/block/sdb/sdb4
+=== f /sys/block/sdb/sdb4/partition
+4
+
+=== l /sys/block/sdc ../devices/pci0000:00/0000:00:17.0/ata1/host0/target0:0:0/0:0:0:0/block/sdc
+=== f /sys/block/sdc/size
+39063650304
+
+=== f /sys/block/sdc/queue/rotational
+1
+
+=== f /sys/block/sdc/removable
+0
+
+=== f /sys/block/sdc/device/model
+ST20000NT001-3PT
+
+=== f /sys/block/sdc/device/vendor
+ATA     
+
+=== d /sys/block/sdc/sdc1
+=== f /sys/block/sdc/sdc1/partition
+1
+
+=== d /sys/block/sdc/sdc2
+=== f /sys/block/sdc/sdc2/partition
+2
+
+=== d /sys/block/sdc/sdc3
+=== f /sys/block/sdc/sdc3/partition
+3
+
+=== d /sys/block/sdc/sdc4
+=== f /sys/block/sdc/sdc4/partition
+4
+
+=== l /sys/block/sdd ../devices/pci0000:00/0000:00:1c.6/0000:03:00.0/ata4/host3/target3:0:0/3:0:0:0/block/sdd
+=== f /sys/block/sdd/size
+39063650304
+
+=== f /sys/block/sdd/queue/rotational
+1
+
+=== f /sys/block/sdd/removable
+0
+
+=== f /sys/block/sdd/device/model
+ST20000NT001-3MB
+
+=== f /sys/block/sdd/device/vendor
+ATA     
+
+=== d /sys/block/sdd/sdd1
+=== f /sys/block/sdd/sdd1/partition
+1
+
+=== d /sys/block/sdd/sdd2
+=== f /sys/block/sdd/sdd2/partition
+2
+
+=== d /sys/block/sdd/sdd3
+=== f /sys/block/sdd/sdd3/partition
+3
+
+=== d /sys/block/sdd/sdd4
+=== f /sys/block/sdd/sdd4/partition
+4
+
+=== l /sys/block/sdza ../devices/pci0000:00/0000:00:1d.0/0000:04:00.0/nvme/nvme0/sdza
+=== f /sys/block/sdza/size
+976773168
+
+=== f /sys/block/sdza/queue/rotational
+0
+
+=== f /sys/block/sdza/removable
+0
+
+=== f /sys/block/sdza/device/model
+KINGSTON SNV3S500G                      
+
+=== f /sys/block/sdza/device/firmware_rev
+P3AR2B12
+
+=== d /sys/block/sdza/sdza1
+=== f /sys/block/sdza/sdza1/partition
+1
+
+=== d /sys/block/sdza/sdza2
+=== f /sys/block/sdza/sdza2/partition
+2
+
+=== d /sys/block/sdza/sdza3
+=== f /sys/block/sdza/sdza3/partition
+3
+
+=== d /sys/block/sdza/sdza4
+=== f /sys/block/sdza/sdza4/partition
+4
+
+=== d /sys/class/block/sda1
+=== d /sys/class/block/sda2
+=== d /sys/class/block/sda3
+=== d /sys/class/block/sda4
+=== d /sys/class/block/sda4/holders/md0
+=== d /sys/class/block/sdb1
+=== d /sys/class/block/sdb2
+=== d /sys/class/block/sdb3
+=== d /sys/class/block/sdb4
+=== d /sys/class/block/sdb4/holders/md0
+=== d /sys/class/block/sdc1
+=== d /sys/class/block/sdc2
+=== d /sys/class/block/sdc3
+=== d /sys/class/block/sdc4
+=== d /sys/class/block/sdc4/holders/md0
+=== d /sys/class/block/sdd1
+=== d /sys/class/block/sdd2
+=== d /sys/class/block/sdd3
+=== d /sys/class/block/sdd4
+=== d /sys/class/block/sdd4/holders/md0
+=== d /sys/class/block/sdza1
+=== d /sys/class/block/sdza2
+=== d /sys/class/block/sdza2/holders/md9
+=== d /sys/class/block/sdza3
+=== d /sys/class/block/sdza3/holders/md8
+=== d /sys/class/block/sdza4
+=== f /sys/class/hwmon/hwmon0/name
+acpitz
+
+=== f /sys/class/hwmon/hwmon0/temp1_input
+27800
+
+=== f /sys/class/hwmon/hwmon1/name
+nvme
+
+=== f /sys/class/hwmon/hwmon1/temp1_input
+27850
+
+=== f /sys/class/hwmon/hwmon1/temp2_input
+30850
+
+=== f /sys/class/hwmon/hwmon1/temp3_input
+48850
+
+=== f /sys/class/hwmon/hwmon1/temp4_input
+27850
+
+=== f /sys/class/hwmon/hwmon1/temp1_label
+Composite
+
+=== f /sys/class/hwmon/hwmon1/temp2_label
+Sensor 1
+
+=== f /sys/class/hwmon/hwmon1/temp3_label
+Sensor 2
+
+=== f /sys/class/hwmon/hwmon1/temp4_label
+Sensor 3
+
+=== f /sys/class/hwmon/hwmon1/temp1_max
+74850
+
+=== f /sys/class/hwmon/hwmon1/temp2_max
+65261850
+
+=== f /sys/class/hwmon/hwmon1/temp3_max
+65261850
+
+=== f /sys/class/hwmon/hwmon1/temp4_max
+65261850
+
+=== f /sys/class/hwmon/hwmon1/temp1_crit
+79850
+
+=== f /sys/class/hwmon/hwmon2/name
+spd5118
+
+=== f /sys/class/hwmon/hwmon2/temp1_input
+32250
+
+=== f /sys/class/hwmon/hwmon2/temp1_max
+55000
+
+=== f /sys/class/hwmon/hwmon2/temp1_crit
+85000
+
+=== f /sys/class/hwmon/hwmon2/device/name
+spd5118
+
+=== f /sys/class/hwmon/hwmon3/name
+coretemp
+
+=== f /sys/class/hwmon/hwmon3/temp1_input
+47000
+
+=== f /sys/class/hwmon/hwmon3/temp2_input
+47000
+
+=== f /sys/class/hwmon/hwmon3/temp3_input
+47000
+
+=== f /sys/class/hwmon/hwmon3/temp4_input
+47000
+
+=== f /sys/class/hwmon/hwmon3/temp5_input
+47000
+
+=== f /sys/class/hwmon/hwmon3/temp6_input
+42000
+
+=== f /sys/class/hwmon/hwmon3/temp7_input
+42000
+
+=== f /sys/class/hwmon/hwmon3/temp8_input
+42000
+
+=== f /sys/class/hwmon/hwmon3/temp9_input
+43000
+
+=== f /sys/class/hwmon/hwmon3/temp1_label
+Package id 0
+
+=== f /sys/class/hwmon/hwmon3/temp2_label
+Core 0
+
+=== f /sys/class/hwmon/hwmon3/temp3_label
+Core 1
+
+=== f /sys/class/hwmon/hwmon3/temp4_label
+Core 2
+
+=== f /sys/class/hwmon/hwmon3/temp5_label
+Core 3
+
+=== f /sys/class/hwmon/hwmon3/temp6_label
+Core 4
+
+=== f /sys/class/hwmon/hwmon3/temp7_label
+Core 5
+
+=== f /sys/class/hwmon/hwmon3/temp8_label
+Core 6
+
+=== f /sys/class/hwmon/hwmon3/temp9_label
+Core 7
+
+=== f /sys/class/hwmon/hwmon3/temp1_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp2_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp3_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp4_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp5_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp6_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp7_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp8_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp9_max
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp1_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp2_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp3_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp4_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp5_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp6_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp7_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp8_crit
+105000
+
+=== f /sys/class/hwmon/hwmon3/temp9_crit
+105000
+
+=== f /sys/class/thermal/thermal_zone0/type
+acpitz
+
+=== f /sys/class/thermal/thermal_zone0/temp
+27800
+
+=== f /sys/class/thermal/thermal_zone1/type
+x86_pkg_temp
+
+=== f /sys/class/thermal/thermal_zone1/temp
+47000
+
+=== f /sys/class/net/br-032fead8c96e/address
+02:00:00:00:00:01
+
+=== f /sys/class/net/br-032fead8c96e/operstate
+up
+
+=== f /sys/class/net/br-032fead8c96e/speed
+10000
+
+=== f /sys/class/net/br-032fead8c96e/mtu
+1500
+
+=== f /sys/class/net/br-032fead8c96e/duplex
+unknown
+
+=== f /sys/class/net/br-032fead8c96e/carrier
+1
+
+=== d /sys/class/net/br-032fead8c96e/bridge
+=== f /sys/class/net/br-21f1677db0ac/address
+02:00:00:00:00:02
+
+=== f /sys/class/net/br-21f1677db0ac/operstate
+down
+
+=== f /sys/class/net/br-21f1677db0ac/speed
+-1
+
+=== f /sys/class/net/br-21f1677db0ac/mtu
+1500
+
+=== f /sys/class/net/br-21f1677db0ac/duplex
+unknown
+
+=== f /sys/class/net/br-21f1677db0ac/carrier
+0
+
+=== d /sys/class/net/br-21f1677db0ac/bridge
+=== f /sys/class/net/br-236f3a160d4f/address
+02:00:00:00:00:03
+
+=== f /sys/class/net/br-236f3a160d4f/operstate
+up
+
+=== f /sys/class/net/br-236f3a160d4f/speed
+10000
+
+=== f /sys/class/net/br-236f3a160d4f/mtu
+1500
+
+=== f /sys/class/net/br-236f3a160d4f/duplex
+unknown
+
+=== f /sys/class/net/br-236f3a160d4f/carrier
+1
+
+=== d /sys/class/net/br-236f3a160d4f/bridge
+=== f /sys/class/net/br-2e277a0508d1/address
+02:00:00:00:00:04
+
+=== f /sys/class/net/br-2e277a0508d1/operstate
+up
+
+=== f /sys/class/net/br-2e277a0508d1/speed
+10000
+
+=== f /sys/class/net/br-2e277a0508d1/mtu
+1500
+
+=== f /sys/class/net/br-2e277a0508d1/duplex
+unknown
+
+=== f /sys/class/net/br-2e277a0508d1/carrier
+1
+
+=== d /sys/class/net/br-2e277a0508d1/bridge
+=== f /sys/class/net/br-67d56359a045/address
+02:00:00:00:00:05
+
+=== f /sys/class/net/br-67d56359a045/operstate
+up
+
+=== f /sys/class/net/br-67d56359a045/speed
+10000
+
+=== f /sys/class/net/br-67d56359a045/mtu
+1500
+
+=== f /sys/class/net/br-67d56359a045/duplex
+unknown
+
+=== f /sys/class/net/br-67d56359a045/carrier
+1
+
+=== d /sys/class/net/br-67d56359a045/bridge
+=== f /sys/class/net/br-9ab07451f4ad/address
+02:00:00:00:00:06
+
+=== f /sys/class/net/br-9ab07451f4ad/operstate
+up
+
+=== f /sys/class/net/br-9ab07451f4ad/speed
+10000
+
+=== f /sys/class/net/br-9ab07451f4ad/mtu
+1500
+
+=== f /sys/class/net/br-9ab07451f4ad/duplex
+unknown
+
+=== f /sys/class/net/br-9ab07451f4ad/carrier
+1
+
+=== d /sys/class/net/br-9ab07451f4ad/bridge
+=== f /sys/class/net/br-c9c2606a5247/address
+02:00:00:00:00:07
+
+=== f /sys/class/net/br-c9c2606a5247/operstate
+up
+
+=== f /sys/class/net/br-c9c2606a5247/speed
+10000
+
+=== f /sys/class/net/br-c9c2606a5247/mtu
+1500
+
+=== f /sys/class/net/br-c9c2606a5247/duplex
+unknown
+
+=== f /sys/class/net/br-c9c2606a5247/carrier
+1
+
+=== d /sys/class/net/br-c9c2606a5247/bridge
+=== f /sys/class/net/br-ce849b5e2812/address
+02:00:00:00:00:08
+
+=== f /sys/class/net/br-ce849b5e2812/operstate
+up
+
+=== f /sys/class/net/br-ce849b5e2812/speed
+10000
+
+=== f /sys/class/net/br-ce849b5e2812/mtu
+1500
+
+=== f /sys/class/net/br-ce849b5e2812/duplex
+unknown
+
+=== f /sys/class/net/br-ce849b5e2812/carrier
+1
+
+=== d /sys/class/net/br-ce849b5e2812/bridge
+=== f /sys/class/net/br-eb5f93be26b8/address
+02:00:00:00:00:09
+
+=== f /sys/class/net/br-eb5f93be26b8/operstate
+up
+
+=== f /sys/class/net/br-eb5f93be26b8/speed
+10000
+
+=== f /sys/class/net/br-eb5f93be26b8/mtu
+1500
+
+=== f /sys/class/net/br-eb5f93be26b8/duplex
+unknown
+
+=== f /sys/class/net/br-eb5f93be26b8/carrier
+1
+
+=== d /sys/class/net/br-eb5f93be26b8/bridge
+=== f /sys/class/net/docker0/address
+02:00:00:00:00:0a
+
+=== f /sys/class/net/docker0/operstate
+down
+
+=== f /sys/class/net/docker0/speed
+-1
+
+=== f /sys/class/net/docker0/mtu
+1500
+
+=== f /sys/class/net/docker0/duplex
+unknown
+
+=== f /sys/class/net/docker0/carrier
+0
+
+=== d /sys/class/net/docker0/bridge
+=== f /sys/class/net/eth0/address
+02:00:00:00:00:0b
+
+=== f /sys/class/net/eth0/operstate
+up
+
+=== f /sys/class/net/eth0/speed
+2500
+
+=== f /sys/class/net/eth0/mtu
+1500
+
+=== f /sys/class/net/eth0/duplex
+full
+
+=== f /sys/class/net/eth0/carrier
+1
+
+=== d /sys/class/net/eth0/device
+=== f /sys/class/net/eth1/address
+02:00:00:00:00:0c
+
+=== f /sys/class/net/eth1/operstate
+down
+
+=== f /sys/class/net/eth1/speed
+-1
+
+=== f /sys/class/net/eth1/mtu
+1500
+
+=== f /sys/class/net/eth1/duplex
+unknown
+
+=== f /sys/class/net/eth1/carrier
+0
+
+=== d /sys/class/net/eth1/device
+=== f /sys/class/net/lo/address
+00:00:00:00:00:00
+
+=== f /sys/class/net/lo/operstate
+unknown
+
+=== f /sys/class/net/lo/speed
+
+=== f /sys/class/net/lo/mtu
+65536
+
+=== f /sys/class/net/lo/duplex
+
+=== f /sys/class/net/lo/carrier
+1
+
+=== f /sys/class/net/tailscale0/address
+
+
+=== f /sys/class/net/tailscale0/operstate
+unknown
+
+=== f /sys/class/net/tailscale0/speed
+-1
+
+=== f /sys/class/net/tailscale0/mtu
+1280
+
+=== f /sys/class/net/tailscale0/duplex
+full
+
+=== f /sys/class/net/tailscale0/carrier
+1
+
+=== f /sys/class/net/veth2c8e0a7/address
+02:00:00:00:00:0d
+
+=== f /sys/class/net/veth2c8e0a7/operstate
+up
+
+=== f /sys/class/net/veth2c8e0a7/speed
+10000
+
+=== f /sys/class/net/veth2c8e0a7/mtu
+1500
+
+=== f /sys/class/net/veth2c8e0a7/duplex
+full
+
+=== f /sys/class/net/veth2c8e0a7/carrier
+1
+
+=== f /sys/class/net/veth33fc727/address
+02:00:00:00:00:0e
+
+=== f /sys/class/net/veth33fc727/operstate
+up
+
+=== f /sys/class/net/veth33fc727/speed
+10000
+
+=== f /sys/class/net/veth33fc727/mtu
+1500
+
+=== f /sys/class/net/veth33fc727/duplex
+full
+
+=== f /sys/class/net/veth33fc727/carrier
+1
+
+=== f /sys/class/net/veth37284ed/address
+02:00:00:00:00:0f
+
+=== f /sys/class/net/veth37284ed/operstate
+up
+
+=== f /sys/class/net/veth37284ed/speed
+10000
+
+=== f /sys/class/net/veth37284ed/mtu
+1500
+
+=== f /sys/class/net/veth37284ed/duplex
+full
+
+=== f /sys/class/net/veth37284ed/carrier
+1
+
+=== f /sys/class/net/veth4259c01/address
+02:00:00:00:00:10
+
+=== f /sys/class/net/veth4259c01/operstate
+up
+
+=== f /sys/class/net/veth4259c01/speed
+10000
+
+=== f /sys/class/net/veth4259c01/mtu
+1500
+
+=== f /sys/class/net/veth4259c01/duplex
+full
+
+=== f /sys/class/net/veth4259c01/carrier
+1
+
+=== f /sys/class/net/veth661c8b6/address
+02:00:00:00:00:11
+
+=== f /sys/class/net/veth661c8b6/operstate
+up
+
+=== f /sys/class/net/veth661c8b6/speed
+10000
+
+=== f /sys/class/net/veth661c8b6/mtu
+1500
+
+=== f /sys/class/net/veth661c8b6/duplex
+full
+
+=== f /sys/class/net/veth661c8b6/carrier
+1
+
+=== f /sys/class/net/veth8a1fa68/address
+02:00:00:00:00:12
+
+=== f /sys/class/net/veth8a1fa68/operstate
+up
+
+=== f /sys/class/net/veth8a1fa68/speed
+10000
+
+=== f /sys/class/net/veth8a1fa68/mtu
+1500
+
+=== f /sys/class/net/veth8a1fa68/duplex
+full
+
+=== f /sys/class/net/veth8a1fa68/carrier
+1
+
+=== f /sys/class/net/veth8b13154/address
+02:00:00:00:00:13
+
+=== f /sys/class/net/veth8b13154/operstate
+up
+
+=== f /sys/class/net/veth8b13154/speed
+10000
+
+=== f /sys/class/net/veth8b13154/mtu
+1500
+
+=== f /sys/class/net/veth8b13154/duplex
+full
+
+=== f /sys/class/net/veth8b13154/carrier
+1
+
+=== f /sys/class/net/vethaf3b155/address
+02:00:00:00:00:14
+
+=== f /sys/class/net/vethaf3b155/operstate
+up
+
+=== f /sys/class/net/vethaf3b155/speed
+10000
+
+=== f /sys/class/net/vethaf3b155/mtu
+1500
+
+=== f /sys/class/net/vethaf3b155/duplex
+full
+
+=== f /sys/class/net/vethaf3b155/carrier
+1
+
+=== f /sys/class/net/vethb2a18a2/address
+02:00:00:00:00:15
+
+=== f /sys/class/net/vethb2a18a2/operstate
+up
+
+=== f /sys/class/net/vethb2a18a2/speed
+10000
+
+=== f /sys/class/net/vethb2a18a2/mtu
+1500
+
+=== f /sys/class/net/vethb2a18a2/duplex
+full
+
+=== f /sys/class/net/vethb2a18a2/carrier
+1
+
+=== f /sys/class/net/vethcd93b36/address
+02:00:00:00:00:16
+
+=== f /sys/class/net/vethcd93b36/operstate
+up
+
+=== f /sys/class/net/vethcd93b36/speed
+10000
+
+=== f /sys/class/net/vethcd93b36/mtu
+1500
+
+=== f /sys/class/net/vethcd93b36/duplex
+full
+
+=== f /sys/class/net/vethcd93b36/carrier
+1
+
+=== f /sys/class/net/vethffbf2bd/address
+02:00:00:00:00:17
+
+=== f /sys/class/net/vethffbf2bd/operstate
+up
+
+=== f /sys/class/net/vethffbf2bd/speed
+10000
+
+=== f /sys/class/net/vethffbf2bd/mtu
+1500
+
+=== f /sys/class/net/vethffbf2bd/duplex
+full
+
+=== f /sys/class/net/vethffbf2bd/carrier
+1
+
+=== f /sys/class/dmi/id/sys_vendor
+retsamarret
+
+=== f /sys/class/dmi/id/board_vendor
+Default string
+
+=== f /sys/class/dmi/id/product_name
+000-F4424Pro-EU325-2000
+
+=== f /sys/class/dmi/id/board_name
+M-ADLN01
+
+=== f /etc/issue
+TOS Version:                   7.0.1341
+
+=== f /etc/os-release
+PRETTY_NAME="Ubuntu 22.04.3 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.3 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+

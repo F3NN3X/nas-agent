@@ -1,0 +1,15 @@
+Personalities : [raid1] [raid0] [linear] 
+md5 : active (auto-read-only) raid1 nvme1n1p1[1] nvme0n1p1[0](S)
+      976630464 blocks super 1.2 [2/1] [_U]
+        resync=DELAYED
+      
+md6 : active raid0 sdg1[1] sdh1[0]
+      3906764800 blocks super 1.2 512k chunks
+      
+md7 : inactive sdi1[0](S)
+      1953382400 blocks super 1.2
+       
+md8 : active linear sdj1[0] sdk1[1]
+      2930000000 blocks super 1.2 0k rounding
+      
+unused devices: <none>
